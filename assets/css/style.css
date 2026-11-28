@@ -182,12 +182,6 @@ strong { font-weight: 600; }
   font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .04em; color: var(--text-inv-2);
   margin-bottom: 28px;
 }
-.status {
-  display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 100px;
-  background: rgba(52, 211, 153, .08); border: 1px solid rgba(52, 211, 153, .25); color: #a7f3d0;
-}
-.status::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0 rgba(52, 211, 153, .6); animation: pulse 2.4s infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, .55); } 70% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); } 100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); } }
 .hero-name {
   font-family: var(--font-display); font-weight: 800;
   font-size: clamp(52px, 10.5vw, 132px); line-height: .92; letter-spacing: -.045em;
