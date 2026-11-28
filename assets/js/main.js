@@ -2,66 +2,18 @@
    Rahul Tammalla Portfolio — Main JS
 ============================================================ */
 
-
-// === CUSTOM CURSOR (desktop only) ===
-const cursorDot  = document.getElementById('cursor-dot');
-const cursorRing = document.getElementById('cursor-ring');
-
-if (cursorDot && cursorRing && window.innerWidth > 768) {
-  let mouseX = 0, mouseY = 0;
-  let ringX  = 0, ringY  = 0;
-
-  document.addEventListener('mousemove', (e) => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-    // Dot follows exactly
-    cursorDot.style.left = mouseX + 'px';
-    cursorDot.style.top  = mouseY + 'px';
-  });
-
-  // Ring lags behind with easing
-  (function animateRing() {
-    ringX += (mouseX - ringX) * 0.11;
-    ringY += (mouseY - ringY) * 0.11;
-    cursorRing.style.left = ringX + 'px';
-    cursorRing.style.top  = ringY + 'px';
-    requestAnimationFrame(animateRing);
-  })();
-
-  // Ring morphs on interactive elements
-  const interactives = document.querySelectorAll('a, button, .other-card, .exp-tab, .fp-img-placeholder');
-  interactives.forEach(el => {
-    el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-    el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
-  });
-
-  // Hide when cursor leaves window
-  document.addEventListener('mouseleave', () => {
-    cursorDot.style.opacity  = '0';
-    cursorRing.style.opacity = '0';
-  });
-  document.addEventListener('mouseenter', () => {
-    cursorDot.style.opacity  = '1';
-    cursorRing.style.opacity = '1';
-  });
-}
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 
-// === NAVBAR: hide on scroll-down, show on scroll-up ===
+// === NAVBAR: solid after scroll, hide on scroll-down, show on scroll-up ===
 const nav = document.getElementById('nav');
 let lastScroll = 0;
 
 window.addEventListener('scroll', () => {
   const current = window.scrollY;
-  nav.classList.toggle('scrolled', current > 50);
-
-  if (current <= 0) {
-    nav.classList.remove('hidden');
-  } else if (current > lastScroll && current > 100) {
-    nav.classList.add('hidden');
-  } else if (current < lastScroll) {
-    nav.classList.remove('hidden');
-  }
+  nav.classList.toggle('scrolled', current > 30);
+  if (current <= 0 || current < lastScroll) nav.classList.remove('hidden');
+  else if (current > lastScroll && current > 120 && !document.body.classList.contains('drawer-open')) nav.classList.add('hidden');
   lastScroll = current;
 }, { passive: true });
 
@@ -72,101 +24,111 @@ const drawer        = document.getElementById('drawer');
 const drawerClose   = document.getElementById('drawerClose');
 const drawerOverlay = document.getElementById('drawerOverlay');
 
-const openDrawer  = () => {
-  drawer.classList.add('open');
-  drawerOverlay.classList.add('visible');
-  document.body.style.overflow = 'hidden';
-};
-const closeDrawer = () => {
-  drawer.classList.remove('open');
-  drawerOverlay.classList.remove('visible');
-  document.body.style.overflow = '';
+const setDrawer = (open) => {
+  drawer.classList.toggle('open', open);
+  drawerOverlay.classList.toggle('visible', open);
+  document.body.classList.toggle('drawer-open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+  hamburger.setAttribute('aria-expanded', String(open));
+  (open ? drawerClose : hamburger).focus();
 };
 
-hamburger.addEventListener('click', openDrawer);
-drawerClose.addEventListener('click', closeDrawer);
-drawerOverlay.addEventListener('click', closeDrawer);
-document.querySelectorAll('.drawer-link').forEach(l => l.addEventListener('click', closeDrawer));
+hamburger.addEventListener('click', () => setDrawer(true));
+drawerClose.addEventListener('click', () => setDrawer(false));
+drawerOverlay.addEventListener('click', () => setDrawer(false));
+document.querySelectorAll('.drawer-link').forEach(l => l.addEventListener('click', () => setDrawer(false)));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && drawer.classList.contains('open')) setDrawer(false); });
 
 
-// === EXPERIENCE TABS ===
-const tabs      = document.querySelectorAll('.exp-tab');
+// === EXPERIENCE TABS (click + arrow keys, indicator follows the active tab) ===
+const tabs      = Array.from(document.querySelectorAll('.exp-tab'));
 const panels    = document.querySelectorAll('.exp-panel');
 const indicator = document.querySelector('.tab-indicator');
 
-function activateTab(btn) {
-  const target = btn.dataset.tab;
-  tabs.forEach(t => t.classList.remove('active'));
-  panels.forEach(p => p.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelector(`[data-panel="${target}"]`).classList.add('active');
-  const idx = Array.from(tabs).indexOf(btn);
-  if (indicator) indicator.style.transform = `translateY(${idx * 42}px)`;
+function placeIndicator(btn) {
+  if (!indicator || !btn) return;
+  indicator.style.setProperty('--ind-y', btn.offsetTop + 'px');
+  indicator.style.setProperty('--ind-h', btn.offsetHeight + 'px');
+  indicator.style.setProperty('--ind-x', btn.offsetLeft + 'px');
+  indicator.style.setProperty('--ind-w', btn.offsetWidth + 'px');
 }
 
-tabs.forEach(tab => tab.addEventListener('click', () => activateTab(tab)));
-
-
-// === SCROLL REVEAL (IntersectionObserver) ===
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
-    }
+function activateTab(btn, focus) {
+  tabs.forEach(t => {
+    const on = t === btn;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
   });
-}, { threshold: 0.12 });
+  panels.forEach(p => p.classList.toggle('active', p.dataset.panel === btn.dataset.tab));
+  placeIndicator(btn);
+  if (focus) { btn.focus(); btn.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+}
 
-document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-
-// === STAGGER grid children ===
-document.querySelectorAll('.other-grid, .skills-block').forEach(grid => {
-  grid.querySelectorAll('.other-card, .skill-group').forEach((child, i) => {
-    child.style.transitionDelay = `${i * 70}ms`;
+tabs.forEach((tab, i) => {
+  const panel = document.querySelector(`[data-panel="${tab.dataset.tab}"]`);
+  tab.id = 'tab-' + tab.dataset.tab;
+  if (panel) { panel.id = 'panel-' + tab.dataset.tab; panel.setAttribute('role', 'tabpanel'); panel.setAttribute('aria-labelledby', tab.id); tab.setAttribute('aria-controls', panel.id); }
+  tab.addEventListener('click', () => activateTab(tab));
+  tab.addEventListener('keydown', (e) => {
+    const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+    if (step) { e.preventDefault(); activateTab(tabs[(i + step + tabs.length) % tabs.length], true); }
   });
 });
+if (tabs.length) {
+  activateTab(tabs.find(t => t.classList.contains('active')) || tabs[0]);
+  window.addEventListener('resize', () => placeIndicator(document.querySelector('.exp-tab.active')));
+}
 
 
-// === ACTIVE NAV LINK (highlights current section) ===
-const sections    = document.querySelectorAll('section[id]');
-const navAnchors  = document.querySelectorAll('.nav-links a');
+// === SCROLL REVEAL ===
+if (reduceMotion || !('IntersectionObserver' in window)) {
+  document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+} else {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
+  document.querySelectorAll('.other-grid, .build-grid').forEach(grid => {
+    grid.querySelectorAll('.reveal').forEach((child, i) => { child.style.transitionDelay = `${Math.min(i, 6) * 60}ms`; });
+  });
+}
+
+
+// === ACTIVE NAV LINK ===
+const navAnchors = document.querySelectorAll('.nav-links a');
 const sectionObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      navAnchors.forEach(a => a.classList.remove('active-link'));
-      const activeLink = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
-      if (activeLink) activeLink.classList.add('active-link');
-    }
+    if (!entry.isIntersecting) return;
+    navAnchors.forEach(a => {
+      const on = a.getAttribute('href') === '#' + entry.target.id;
+      a.classList.toggle('active-link', on);
+      on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+    });
   });
 }, { rootMargin: '-40% 0px -55% 0px' });
+document.querySelectorAll('section[id]').forEach(s => sectionObserver.observe(s));
 
-sections.forEach(s => sectionObserver.observe(s));
 
-
-// === STAT COUNTER (animated on first scroll-into-view) ===
+// === STAT COUNTERS ===
 const statNums = document.querySelectorAll('.stat-num');
-
-const counterObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    const el       = entry.target;
-    const target   = parseInt(el.dataset.target, 10);
-    const duration = 1400;
-    const startTs  = performance.now();
-
-    (function tick(now) {
-      const elapsed  = now - startTs;
-      const progress = Math.min(elapsed / duration, 1);
-      // Ease out cubic
-      const eased    = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.round(eased * target);
-      if (progress < 1) requestAnimationFrame(tick);
-    })(performance.now());
-
-    counterObserver.unobserve(el);
-  });
-}, { threshold: 0.6 });
-
-statNums.forEach(el => counterObserver.observe(el));
+if (reduceMotion) {
+  statNums.forEach(el => { el.textContent = el.dataset.target; });
+} else {
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target, target = parseInt(el.dataset.target, 10), start = performance.now();
+      (function tick(now) {
+        const p = Math.min((now - start) / 1400, 1);
+        el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * target);
+        if (p < 1) requestAnimationFrame(tick);
+      })(start);
+      counterObserver.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  statNums.forEach(el => counterObserver.observe(el));
+}

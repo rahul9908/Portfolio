@@ -16,32 +16,30 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X3T2V9K1VE');</script>
 </head>
 <body>
-  <!-- Custom cursor (desktop only) -->
-  <div id="cursor-dot"  class="cursor-dot"></div>
-  <div id="cursor-ring" class="cursor-ring"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============================================================
        NAVBAR
   ============================================================ -->
   <header class="nav" id="nav">
-    <nav class="nav-inner">
+    <nav class="nav-inner" aria-label="Main">
       <a href="./" class="nav-logo">RT<span class="dot">.</span></a>
       <ul class="nav-links">
-        <li><a href="#about"><span class="num">01.</span> About</a></li>
-        <li><a href="#experience"><span class="num">02.</span> Experience</a></li>
-        <li><a href="#work"><span class="num">03.</span> Work</a></li>
-        <li><a href="#contact"><span class="num">04.</span> Contact</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="../assets/download/Rahul_Resume_ML.pdf" class="btn-outline" download>Resume</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
         <i class="fa-solid fa-bars" id="hamIcon"></i>
       </button>
     </nav>
   </header>
 
   <!-- Mobile drawer -->
-  <div class="drawer" id="drawer">
-    <button class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></button>
+  <div class="drawer" id="drawer" aria-label="Menu">
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
     <nav class="drawer-nav">
       <ol>
         <li><a href="#about" class="drawer-link"><span>01.</span> About</a></li>
@@ -56,79 +54,29 @@
 
 
   <!-- ============================================================
-       SIDE RAILS (desktop only)
-  ============================================================ -->
-
-  <!-- Left rail: social icons + line -->
-  <div class="side-rail side-left">
-    <ul class="side-social">
-      <li><a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
-      <li><a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
-      <li><a href="mailto:tammalr@clarkson.edu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
-    </ul>
-  </div>
-
-  <!-- Right rail: rotated email + line -->
-  <div class="side-rail side-right">
-    <a href="mailto:tammalr@clarkson.edu" class="side-email">tammalr@clarkson.edu</a>
-  </div>
-
-
-  <!-- ============================================================
        MAIN CONTENT
   ============================================================ -->
-  <main>
+  <main id="main">
 
     <!-- ============================================================
          HERO
     ============================================================ -->
     <section id="home" class="hero">
       <div class="hero-inner">
-        <p class="hero-label fade-up" style="--delay:100ms">Hi, my name is</p>
-        <h1 class="hero-name fade-up" style="--delay:200ms">Rahul Tammalla.</h1>
-        <h2 class="hero-tagline fade-up" style="--delay:300ms">I build
-          <span class="role-rotator" aria-label="models that hold up, retrieval pipelines, ML pipelines, predictive models, signal from noise">
-            <span class="role-track">
-              <span>models that hold up.</span>
-              <span>retrieval pipelines.</span>
-              <span>ML pipelines.</span>
-              <span>predictive models.</span>
-              <span>signal from noise.</span>
-            </span>
+        <p class="hero-kicker fade-up" style="--delay:80ms"><span class="status">Open to full-time roles</span> Richmond, VA &middot; open to relocation</p>
+        <h1 class="hero-name fade-up" style="--delay:160ms">Rahul Tammalla<span class="dot">.</span></h1>
+        <p class="hero-role fade-up" style="--delay:240ms">Machine Learning Engineer <em>/</em> Data Scientist</p>
+        <p class="hero-desc fade-up" style="--delay:320ms">Specializing in embedding models, similarity search and statistical modeling, from EDA and feature engineering through model validation and production delivery. M.S. Applied Data Science, Clarkson University (Merit Scholar), with research on LLM evaluation.</p>
+        <div class="hero-cta fade-up" style="--delay:400ms">
+          <a href="#work" class="btn-primary">View my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline">Get in touch</a>
+          <span class="hero-social">
+            <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
           </span>
-        </h2>
-        <p class="hero-desc fade-up" style="--delay:400ms">
-          <strong>Machine Learning Engineer &amp; Data Scientist</strong> specializing in embedding models, similarity search and statistical modeling, from EDA and feature engineering through model validation and production delivery. M.S. Applied Data Science, Clarkson University (Merit Scholar), with research on LLM evaluation.
-        </p>
-        <div class="hero-cta fade-up" style="--delay:500ms">
-          <a href="#work" class="btn-outline btn-magnetic">Check out my work &#8594;</a>
-        </div>
-        <!-- Scrolling role marquee -->
-        <div class="marquee-wrap fade-up" style="--delay:650ms" aria-hidden="true">
-          <div class="marquee-track">
-            <span>ML Engineer</span><span class="msep">/</span>
-            <span>Data Scientist</span><span class="msep">/</span>
-            <span>PyTorch</span><span class="msep">/</span>
-            <span>scikit-learn</span><span class="msep">/</span>
-            <span>XGBoost</span><span class="msep">/</span>
-            <span>FAISS</span><span class="msep">/</span>
-            <span>MLflow</span><span class="msep">/</span>
-            <span>Embeddings</span><span class="msep">/</span>
-            <span>Statistics</span><span class="msep">/</span>
-            <span>PySpark</span><span class="msep">/</span>
-            <span>ML Engineer</span><span class="msep">/</span>
-            <span>Data Scientist</span><span class="msep">/</span>
-            <span>PyTorch</span><span class="msep">/</span>
-            <span>scikit-learn</span><span class="msep">/</span>
-            <span>XGBoost</span><span class="msep">/</span>
-            <span>FAISS</span><span class="msep">/</span>
-            <span>MLflow</span><span class="msep">/</span>
-            <span>Embeddings</span><span class="msep">/</span>
-            <span>Statistics</span><span class="msep">/</span>
-            <span>PySpark</span><span class="msep">/</span>
-          </div>
         </div>
       </div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll to About">Scroll</a>
     </section>
 
     <!-- STATS STRIP -->
@@ -235,12 +183,12 @@
       <div class="container">
         <h2 class="section-heading reveal"><span class="section-num">02.</span> Where I've Worked</h2>
         <div class="exp-container reveal">
-          <div class="exp-tabs" role="tablist">
+          <div class="exp-tabs" role="tablist" aria-label="Employers">
             <button class="exp-tab active" data-tab="balanx" role="tab">BalanX Bio</button>
             <button class="exp-tab" data-tab="clarkson" role="tab">Clarkson</button>
             <button class="exp-tab" data-tab="i4di" role="tab">I4DI</button>
             <button class="exp-tab" data-tab="cognizant" role="tab">Cognizant</button>
-            <div class="tab-indicator"></div>
+            <div class="tab-indicator" aria-hidden="true"></div>
           </div>
           <div class="exp-panels">
 
@@ -318,8 +266,8 @@
             </div>
             <div class="fp-image">
               <a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener">
-                <div class="fp-img-placeholder" style="background: linear-gradient(135deg, #1a1a4e 0%, #312e81 50%, #1e1b4b 100%);">
-                  <div class="fp-img-label">
+                <div class="fp-img-placeholder">
+                  <div class="fp-img-label" aria-hidden="true">
                     <i class="fa-solid fa-magnifying-glass-chart"></i>
                     <span>BM25 vs Dense vs Rerank</span>
                   </div>
@@ -343,8 +291,8 @@
             </div>
             <div class="fp-image">
               <a href="https://github.com/rahul9908" target="_blank" rel="noopener">
-                <div class="fp-img-placeholder" style="background: linear-gradient(135deg, #0c2340 0%, #0c4a6e 50%, #0a192f 100%);">
-                  <div class="fp-img-label">
+                <div class="fp-img-placeholder">
+                  <div class="fp-img-label" aria-hidden="true">
                     <i class="fa-solid fa-map-location-dot"></i>
                     <span>25GB+ &middot; Forecasting</span>
                   </div>
@@ -368,8 +316,8 @@
             </div>
             <div class="fp-image">
               <a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener">
-                <div class="fp-img-placeholder" style="background: linear-gradient(135deg, #14532d 0%, #166534 50%, #052e16 100%);">
-                  <div class="fp-img-label">
+                <div class="fp-img-placeholder">
+                  <div class="fp-img-label" aria-hidden="true">
                     <i class="fa-solid fa-chart-line"></i>
                     <span>R&sup2; 0.928 &middot; Time-Based Holdout</span>
                   </div>
@@ -385,7 +333,6 @@
 
           <div class="other-card reveal">
             <div class="card-top">
-              <i class="fa-solid fa-folder-open card-folder"></i>
               <div class="card-links">
                 <a href="https://recall-memory-three.vercel.app" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
               </div>
@@ -397,7 +344,6 @@
 
           <div class="other-card reveal">
             <div class="card-top">
-              <i class="fa-solid fa-folder-open card-folder"></i>
               <div class="card-links">
                 <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
@@ -409,7 +355,6 @@
 
           <div class="other-card reveal">
             <div class="card-top">
-              <i class="fa-solid fa-folder-open card-folder"></i>
               <div class="card-links">
                 <a href="https://github.com/rahul9908/clinical-consent-NER-Project" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
@@ -421,7 +366,6 @@
 
           <div class="other-card reveal">
             <div class="card-top">
-              <i class="fa-solid fa-folder-open card-folder"></i>
               <div class="card-links">
                 <a href="https://github.com/rahul9908/saas-fpa-financial-model" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
@@ -433,7 +377,6 @@
 
           <div class="other-card reveal">
             <div class="card-top">
-              <i class="fa-solid fa-folder-open card-folder"></i>
               <div class="card-links">
                 <a href="https://rahul9908.github.io/escaperl-game/" target="_blank" rel="noopener" aria-label="Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 <a href="https://github.com/rahul9908/escaperl-game" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
@@ -446,7 +389,6 @@
 
           <div class="other-card reveal">
             <div class="card-top">
-              <i class="fa-solid fa-folder-open card-folder"></i>
               <div class="card-links">
                 <a href="https://github.com/rahul9908/US-Accident-Insights" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
@@ -526,11 +468,11 @@
           <p class="contact-overline">05. What's Next?</p>
           <h2 class="contact-heading">Get In Touch.</h2>
           <p class="contact-desc">I'm open to Machine Learning Engineer and Data Scientist roles. If you have a question, an opportunity, or a messy dataset that needs a model, my inbox is always open.</p>
-          <a href="mailto:tammalr@clarkson.edu" class="btn-outline btn-large">Say Hello &#8594;</a>
+          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline btn-large">Say Hello &#8594;</a>
           <div class="contact-links">
-            <a href="https://github.com/rahul9908" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
-            <a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="mailto:tammalr@clarkson.edu"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:rahultammalla1553@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
           </div>
         </div>
       </div>
@@ -550,5 +492,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/visit.js" defer></script>
 </body>
 </html>
