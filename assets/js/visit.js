@@ -3,7 +3,7 @@
    Off until NOTIFY_TO is set. Open any page with ?notrack once to stop
    your own visits from being reported on that browser. */
 (() => {
-  const NOTIFY_TO = '';   // FormSubmit address or alias, e.g. 'you@example.com'
+  const NOTIFY_TO = 'rahultammalla@gmail.com';   // FormSubmit address or alias, e.g. 'you@example.com'
   const NAMES = {
     '/': 'Main portfolio (AI + Data)',
     '/ai/': 'AI / FDE / GTM portfolio',
