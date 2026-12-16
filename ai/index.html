@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/ai.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-X3T2V9K1VE"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X3T2V9K1VE');</script>
 </head>
@@ -63,12 +64,12 @@
     ============================================================ -->
     <section id="home" class="hero">
       <div class="hero-inner">
-        <p class="hero-kicker fade-up" style="--delay:80ms">Richmond, VA &middot; open to relocation</p>
+        <p class="hero-kicker fade-up" style="--delay:80ms">Based in Richmond, VA. Open to relocation.</p>
         <h1 class="hero-name fade-up" style="--delay:160ms">Rahul Tammalla<span class="dot">.</span></h1>
         <p class="hero-role fade-up" style="--delay:240ms">AI Engineer <em>/</em> Forward Deployed <em>/</em> GTM</p>
-        <p class="hero-desc fade-up" style="--delay:320ms">Building production agentic LLM systems and RAG pipelines, and deploying them end to end: from client data ingestion and AI-powered workflow automation to the APIs and AWS backends that put them in front of real users. M.S. Applied Data Science, Clarkson University (Merit Scholar).</p>
+        <p class="hero-desc fade-up" style="--delay:320ms">I build LLM agents and RAG systems and ship them on AWS. Right now I'm at BalanX Bio, building long-term memory for an AI wellness chatbot. Before that I spent three years as a data engineer on Gilead's data platform at Cognizant. M.S. Applied Data Science, Clarkson University.</p>
         <div class="hero-cta fade-up" style="--delay:400ms">
-          <a href="#work" class="btn-primary">View my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          <a href="#work" class="btn-primary">View my work</a>
           <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline">Get in touch</a>
           <span class="hero-social">
             <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
@@ -113,8 +114,8 @@
         <h2 class="section-heading reveal"><span class="section-num">01.</span> About Me</h2>
         <div class="about-inner">
           <div class="about-text reveal">
-            <p>I'm a data &amp; AI engineer who builds things across the full stack, from wrangling 20M-record datasets and designing ETL pipelines to deploying multi-agent LLM systems with real latency budgets. M.S. in Applied Data Science at Clarkson University (GPA 3.8/4.0, Merit Scholar), currently an AI Developer Intern at BalanX Bio.</p>
-            <p>My work sits where AI engineering meets deployment and automation: shipping agentic systems into production against real requirements, integrating them with the APIs, data and tools a business already runs on, and backing them with four years of production data engineering. I care about systems that are reliable, measurable and actually useful to the people using them.</p>
+            <p>I'm an AI developer intern at <strong>BalanX Bio</strong>, where I build the memory system for an AI wellness chatbot: what it saves, what it recalls, and how it handles requests to forget.</p>
+            <p>Before moving into AI, I worked as a data engineer at Cognizant, running Airflow and Snowflake pipelines for <strong>Gilead Life Sciences</strong>. That background is why I test retrieval changes against a baseline before shipping them. M.S. Applied Data Science, Clarkson University (GPA 3.8, Merit Scholar).</p>
             <ul class="about-tech-list">
               <li>LangChain / LangGraph</li>
               <li>Python / FastAPI</li>
@@ -124,7 +125,7 @@
               <li>Tableau / Power BI</li>
             </ul>
             <div class="about-chips">
-              <span><i class="fa-solid fa-location-dot"></i> Richmond, VA &middot; Open to Relocation</span>
+              <span><i class="fa-solid fa-location-dot"></i> Richmond, VA, open to relocation</span>
             </div>
           </div>
           <div class="about-img reveal">
@@ -168,8 +169,8 @@
           <!-- copy — right -->
           <div class="world-text reveal">
             <p class="world-overline">3D Portfolio World</p>
-            <h2 class="world-title">A Portfolio You Can Actually Walk Around In</h2>
-            <p class="world-desc">I built a fully interactive 3D world you can explore in your browser. But the real trick: every NPC in the game is powered by a <strong>custom RAG system</strong>. Walk up to any character, ask about my projects or experience, and they respond using semantic search over my entire knowledge base. No scripted responses.</p>
+            <h2 class="world-title">A 3D portfolio you can walk around in</h2>
+            <p class="world-desc">A 3D world that runs in your browser. Each character answers questions about my projects and experience, using a RAG system (FAISS retrieval plus an LLM) over my own knowledge base.</p>
 
             <div class="rag-flow">
               <div class="rag-step">
@@ -193,7 +194,7 @@
             </ul>
 
             <a href="https://rahul3dportfolio.vercel.app/" target="_blank" rel="noopener" class="btn-primary world-cta">
-              Enter the World <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              Enter the 3D world
             </a>
           </div>
 
@@ -217,10 +218,10 @@
           <!-- copy — left -->
           <div class="world-text reveal">
             <p class="world-overline">Recall &middot; AI Memory Layer</p>
-            <h2 class="world-title">A Second Memory That Only Answers From What You Told It</h2>
-            <p class="world-desc">A mobile-first PWA that works as a personal memory layer. Capture by text, voice, photo or link; Recall extracts people, places, topics, intent and sentiment, links each memory to the right person, and answers natural-language questions <strong>using only what has been stored</strong>, showing its sources and saying so plainly when it has nothing.</p>
-            <p class="world-desc">Built around a <strong>provider-agnostic AI layer</strong> that is <strong>ready to integrate with LLMs (Claude, Gemini or Codex)</strong>: a hosted model can be swapped in behind a serverless endpoint without touching the UI. Until then, a fully on-device fallback engine in TypeScript does the work: rule-based entity extraction, sparse vector embeddings with concept expansion, and cosine-similarity retrieval. The demo runs with no API key, no backend and no sign-up.</p>
-            <p class="world-desc">Storage sits behind its own layer as well. It persists to local storage today and <strong>can be connected to any type of database</strong>: SQL (PostgreSQL, MySQL), NoSQL (MongoDB, Firebase, DynamoDB) or a vector store (Pinecone, pgvector, Chroma).</p>
+            <h2 class="world-title">Recall: a memory app that answers from your notes</h2>
+            <p class="world-desc">A mobile web app for saving notes, photos, voice memos and links, then asking questions about them. It picks out people, places and topics, links each memory to a person, and answers only from what you saved, with sources. If nothing matches, it says so.</p>
+            <p class="world-desc">The AI layer is provider-agnostic, so Claude, Gemini or Codex can be plugged in behind a serverless endpoint without changing the UI. The demo runs fully on the device with rule-based extraction and vector search, so it needs no API key or sign-up.</p>
+            <p class="world-desc">Data is stored locally for now, behind a storage layer that can be connected to SQL, NoSQL or vector databases such as PostgreSQL, MongoDB or Pinecone.</p>
 
             <div class="rag-flow">
               <div class="rag-step">
@@ -245,7 +246,7 @@
 
             <div class="recall-cta">
               <a href="https://recall-memory-three.vercel.app" target="_blank" rel="noopener" class="btn-primary world-cta">
-                Open Recall <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Open Recall
               </a>
             </div>
           </div>
@@ -281,25 +282,25 @@
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-comments"></i></div>
             <h3>AI Chatbots &amp; RAG Systems</h3>
-            <p>Custom knowledge assistants that let users query documents, databases, or internal wikis in plain English. Hybrid semantic + keyword search, vector stores, and LLM response generation — from customer support bots to internal ops tools.</p>
+            <p>Assistants that answer questions from documents, databases or internal wikis, using hybrid keyword and semantic search.</p>
           </div>
 
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-robot"></i></div>
             <h3>Autonomous AI Agents</h3>
-            <p>Multi-agent systems that plan, route, and self-correct across complex workflows — think monitoring pipelines that diagnose and fix themselves, research agents that synthesize across sources, or orchestrators that coordinate specialized sub-agents.</p>
+            <p>Systems that split a task across specialized agents, like my DevOps swarm that diagnoses outages and proposes fixes for a human to approve.</p>
           </div>
 
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-rocket"></i></div>
             <h3>Forward-Deployed AI Systems</h3>
-            <p>Owning a system end to end against a real customer's requirements: ingesting their data, wiring the model and retrieval layer, and deploying it on their cloud within the latency, cost and reliability budget it actually has to meet.</p>
+            <p>Taking a customer's requirements and data and delivering a working AI system on their cloud, within their latency and cost limits.</p>
           </div>
 
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-gears"></i></div>
             <h3>GTM &amp; Workflow Automation</h3>
-            <p>AI-powered automation that connects LLMs to the APIs and tools a business already runs on, through REST APIs, webhooks and CRMs, so routing, enrichment and reporting happen without manual effort.</p>
+            <p>Connecting LLMs to the tools a business already uses, like CRMs, webhooks and REST APIs, to automate routing, enrichment and reporting.</p>
           </div>
 
         </div>
@@ -325,7 +326,7 @@
 
             <div class="exp-panel active" data-panel="balanx">
               <h3 class="exp-title">AI Developer Intern <span class="exp-company">@ <a href="#" class="accent-link">BalanX Bio</a></span></h3>
-              <p class="exp-date">July 2026 &ndash; Present &middot; East Lansing, MI &middot; NVIDIA Inception Program</p>
+              <p class="exp-date">July 2026 &ndash; Present, East Lansing, MI (NVIDIA Inception Program)</p>
               <ul class="exp-bullets">
                 <li>Cut false-positive writes <strong>40%</strong> in a long-term emotion-memory system for an LLM avatar on AWS via pattern clustering.</li>
                 <li>Stopped resolved patterns from resurfacing with a hybrid semantic, emotion and recency scorer, lifting retrieval relevance <strong>20%</strong>.</li>
@@ -337,7 +338,7 @@
 
             <div class="exp-panel" data-panel="clarkson">
               <h3 class="exp-title">AI/ML Research Assistant <span class="exp-company">@ <a href="#" class="accent-link">Clarkson University</a></span></h3>
-              <p class="exp-date">January 2025 &ndash; June 2026 &middot; Potsdam, NY</p>
+              <p class="exp-date">January 2025 &ndash; June 2026, Potsdam, NY</p>
               <ul class="exp-bullets">
                 <li>Identified <strong>15</strong> significant predictors of stroke-related <strong>911</strong> dispatch delays by building an ML pipeline over <strong>20M+</strong> NEMSIS records.</li>
                 <li>Raised data quality to <strong>95%</strong> for model training by resolving <strong>1M+</strong> missing values via multivariate imputation in PySpark.</li>
@@ -347,7 +348,7 @@
 
             <div class="exp-panel" data-panel="i4di">
               <h3 class="exp-title">AI Engineer Intern <span class="exp-company">@ <a href="#" class="accent-link">I4DI</a></span></h3>
-              <p class="exp-date">May 2025 &ndash; August 2025 &middot; Washington, DC</p>
+              <p class="exp-date">May 2025 &ndash; August 2025, Washington, DC</p>
               <ul class="exp-bullets">
                 <li>Owned design of a FAISS RAG pipeline with a real-time knowledge-base override, keeping answers current in under <strong>3 seconds</strong>.</li>
                 <li>Lowered retrieval latency <strong>42%</strong> (<strong>5.1s</strong> -&gt; <strong>2.9s</strong>) and lifted Precision@K <strong>30%</strong> by batching PyTorch GTE embeddings over <strong>1K+</strong> chunks.</li>
@@ -357,7 +358,7 @@
 
             <div class="exp-panel" data-panel="cognizant">
               <h3 class="exp-title">Data Engineer <span class="exp-company">@ <a href="#" class="accent-link">Cognizant Technology Solutions</a></span></h3>
-              <p class="exp-date">October 2021 &ndash; August 2024 &middot; Remote &middot; Client: Gilead Life Sciences</p>
+              <p class="exp-date">October 2021 &ndash; August 2024, Remote, Client: Gilead Life Sciences</p>
               <ul class="exp-bullets">
                 <li>Loaded <strong>5M+</strong> daily records into Snowflake for Gilead Life Sciences through Airflow/SQL ETL on AWS with Databricks and PySpark.</li>
                 <li>Reduced Airflow pipeline failures <strong>70%</strong> by adding automated retry logic and dependency-aware scheduling to the Snowflake loads.</li>
@@ -378,7 +379,7 @@
     ============================================================ -->
     <section id="work" class="section section-light">
       <div class="container">
-        <h2 class="section-heading reveal"><span class="section-num">03.</span> Some Things I've Built</h2>
+        <h2 class="section-heading reveal">Projects</h2>
 
         <!-- Featured projects -->
         <div class="featured-list">
@@ -389,7 +390,7 @@
               <p class="fp-overline">Featured Project</p>
               <h3 class="fp-title"><a href="https://github.com/rahul9908/DevOps-Agent-Swarm" target="_blank" rel="noopener">DevOps Agent Swarm</a></h3>
               <div class="fp-desc">
-                <p>Autonomous 6-agent swarm (Observer, Diagnoser, Remediator, Safety, Orchestrator, Learner) with LLM-powered root-cause diagnosis over NATS JetStream. Incident remediation via FSM with human-in-the-loop approval gates across complex failure scenarios.</p>
+                <p>Six AI agents (Observer, Diagnoser, Remediator, Safety, Orchestrator, Learner) that detect outages, use an LLM to find the root cause, and propose a fix that a human approves before it runs. The agents talk to each other over NATS JetStream.</p>
               </div>
               <ul class="fp-tech">
                 <li>LangGraph</li><li>NATS JetStream</li><li>FastAPI</li><li>Docker</li><li>Gemini</li>
@@ -416,8 +417,7 @@
               <p class="fp-overline">Featured Project</p>
               <h3 class="fp-title"><a href="https://github.com/rahul9908" target="_blank" rel="noopener">Multimodal AI Learning &amp; Assessment Platform</a></h3>
               <div class="fp-desc">
-                <p>Turns any PDF into an LLM-written quiz for about <strong>$0.001</strong> each: upload a document, and the platform extracts its content and generates questions with answers and explanations.</p>
-                <p>Built with a FastAPI backend and a React front end, with prompt-injection defenses so instructions hidden inside an uploaded document can't take over the model.</p>
+                <p>Upload a PDF and get an LLM-written quiz with answers and explanations, for about <strong>$0.001</strong> per quiz. Built with FastAPI and React, with defenses against prompt injection.</p>
               </div>
               <ul class="fp-tech"><li>LLM</li><li>FastAPI</li><li>React</li><li>Prompt Security</li></ul>
               <div class="fp-links">
@@ -429,7 +429,7 @@
                 <div class="fp-img-placeholder">
                   <div class="fp-img-label" aria-hidden="true">
                     <i class="fa-solid fa-graduation-cap"></i>
-                    <span>PDF to Quiz &middot; $0.001 Each</span>
+                    <span>PDF to quiz for $0.001</span>
                   </div>
                 </div>
               </a>
@@ -442,7 +442,7 @@
               <p class="fp-overline">Featured Project</p>
               <h3 class="fp-title"><a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener">Hybrid Support Search</a></h3>
               <div class="fp-desc">
-                <p>Production-grade retrieval service fusing BM25 lexical search with dense embeddings and cross-encoder reranking over a support knowledge base. Immutable checksummed index bundles, quality gates blocking degraded releases, and full observability via Prometheus and MLflow.</p>
+                <p>Support search that combines keyword search (BM25), semantic search and a reranking model. A release is blocked automatically if search quality drops, and the service is monitored with Prometheus and MLflow.</p>
               </div>
               <ul class="fp-tech">
                 <li>FAISS</li><li>Sentence Transformers</li><li>FastAPI</li><li>PostgreSQL</li><li>Kubernetes</li>
@@ -466,7 +466,7 @@
         </div>
 
         <!-- Other noteworthy projects -->
-        <h3 class="other-heading reveal">Other Noteworthy Projects</h3>
+        <h3 class="other-heading reveal">More projects</h3>
         <div class="other-grid">
 
           <div class="other-card reveal">
@@ -487,7 +487,7 @@
               </div>
             </div>
             <h4 class="card-title">Clinical Consent NER</h4>
-            <p class="card-desc">Fine-tuned Transformer NER on clinical consent docs — 85% F1, 88% risk-classification accuracy. Automates legal language review at scale.</p>
+            <p class="card-desc">Fine-tuned a Transformer NER model on clinical consent documents: 85% F1, and 88% accuracy at flagging risky language.</p>
             <ul class="card-tech"><li>spaCy</li><li>Transformers</li><li>scikit-learn</li></ul>
           </div>
 
@@ -498,7 +498,7 @@
                 <a href="https://github.com/rahul9908/escaperl-game" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
             </div>
-            <h4 class="card-title">EscapeRL &mdash; Q-Learning Maze</h4>
+            <h4 class="card-title">EscapeRL: Q-Learning Maze</h4>
             <p class="card-desc">Interactive RL agent navigating a 15×15 dynamic maze with real-time training visualization and a live map editor. 80%+ policy convergence.</p>
             <ul class="card-tech"><li>React</li><li>Q-Learning</li><li>JavaScript</li></ul>
           </div>
@@ -510,7 +510,7 @@
               </div>
             </div>
             <h4 class="card-title">NYC Public Safety Analytics</h4>
-            <p class="card-desc">25GB+ NYC 311/NYPD dataset processed with Python/SQL — 12+ spatial safety patterns at 82%+ accuracy, surfaced via Folium maps and a FastAPI dashboard.</p>
+            <p class="card-desc">Processed 25GB+ of NYC 311 and NYPD data with Python and SQL and found 12+ spatial safety patterns, shown in Folium maps and a FastAPI dashboard.</p>
             <ul class="card-tech"><li>Python</li><li>SQL</li><li>FastAPI</li><li>Folium</li></ul>
           </div>
 
@@ -521,7 +521,7 @@
               </div>
             </div>
             <h4 class="card-title">News Scraper &amp; Summarizer</h4>
-            <p class="card-desc">DistilBERT classification + T5 abstractive summarization pipeline with a real-time Streamlit interface for news at scale.</p>
+            <p class="card-desc">Classifies news articles with DistilBERT and summarizes them with T5, in a Streamlit app.</p>
             <ul class="card-tech"><li>DistilBERT</li><li>T5</li><li>Streamlit</li></ul>
           </div>
 
@@ -532,14 +532,14 @@
               </div>
             </div>
             <h4 class="card-title">US Accident Insights</h4>
-            <p class="card-desc">Geospatial + temporal analysis of 4.2M+ traffic records in R — reproducible Markdown workflows surfacing key risk patterns.</p>
+            <p class="card-desc">Location and time analysis of 4.2M+ US traffic records in R, with reproducible R Markdown reports.</p>
             <ul class="card-tech"><li>R</li><li>ggplot2</li><li>Statistical Analysis</li></ul>
           </div>
 
         </div>
 
         <!-- Data & Business Analytics projects -->
-        <h3 class="other-heading reveal">Data &amp; Business Analytics</h3>
+        <h3 class="other-heading reveal">Data and analytics projects</h3>
         <div class="other-grid">
 
           <div class="other-card reveal">
@@ -560,7 +560,7 @@
               </div>
             </div>
             <h4 class="card-title">Revenue &amp; Retention Analytics</h4>
-            <p class="card-desc">End-to-end analytics platform over 125K orders — $26.76M revenue reconciled to $0.00 variance, 92.8% forecast accuracy, and a Power BI + Streamlit reporting layer.</p>
+            <p class="card-desc">Analytics over 125K orders: $26.76M in revenue fully reconciled against Excel, a revenue forecast with R&sup2; 0.928, and Power BI and Streamlit dashboards.</p>
             <ul class="card-tech"><li>dbt</li><li>Power BI</li><li>Streamlit</li><li>Python</li></ul>
           </div>
 
@@ -571,7 +571,7 @@
               </div>
             </div>
             <h4 class="card-title">Reporting Governance Modernization</h4>
-            <p class="card-desc">Replaced fragmented spreadsheet reporting with a governed, certified Power BI product — cut reporting cycle 5 days &rarr; 2 and released ~$69K in annual capacity.</p>
+            <p class="card-desc">Replaced scattered department spreadsheets with one governed Power BI report. The reporting cycle went from 5 days to 2, freeing about $69K of staff time a year.</p>
             <ul class="card-tech"><li>Power BI</li><li>DAX</li><li>SQL</li></ul>
           </div>
 
@@ -582,7 +582,7 @@
               </div>
             </div>
             <h4 class="card-title">Home Depot Financial Analysis</h4>
-            <p class="card-desc">SEC XBRL data pipeline feeding an Excel/Power BI valuation model — margin, ROIC, and acquisition-adjusted growth analysis behind a hold/monitor recommendation.</p>
+            <p class="card-desc">Pulled Home Depot&rsquo;s SEC filings into an Excel and Power BI model to analyze margins, ROIC and growth, ending in a hold/monitor recommendation.</p>
             <ul class="card-tech"><li>Python</li><li>Power BI</li><li>Excel</li><li>SEC API</li></ul>
           </div>
 
@@ -604,7 +604,7 @@
               </div>
             </div>
             <h4 class="card-title">AI Support Operating Model</h4>
-            <p class="card-desc">Human-governed AI customer-support design using Claude for classification and drafting — 91.5% accuracy and ~24% faster handling under mandatory human approval gates.</p>
+            <p class="card-desc">Designed an AI-assisted support process where Claude classifies and drafts replies and a person approves each one: 91.5% classification accuracy and about 24% faster handling in the pilot.</p>
             <ul class="card-tech"><li>Claude</li><li>Prompt Engineering</li><li>Power BI</li><li>BPMN</li></ul>
           </div>
 
@@ -652,8 +652,8 @@
         <div class="certs-row reveal">
           <p class="certs-label">Certifications</p>
           <div class="certs-list">
-            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> Databricks Performance Optimization &mdash; Databricks Academy &middot; Oct 2026</span>
-            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> AI Fluency Framework &amp; Foundations &mdash; Anthropic &middot; Jun 2026</span>
+            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> Databricks Performance Optimization, Databricks Academy, Oct 2026</span>
+            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> AI Fluency Framework &amp; Foundations, Anthropic, Jun 2026</span>
           </div>
         </div>
       </div>
@@ -669,7 +669,7 @@
           <p class="contact-overline">05. What's Next?</p>
           <h2 class="contact-heading">Get In Touch.</h2>
           <p class="contact-desc">I'm open to full-time roles in AI Engineering, Forward Deployed Engineering and GTM Engineering. Whether you have a question, an opportunity, or just want to say hi, my inbox is always open.</p>
-          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline btn-large">Say Hello &#8594;</a>
+          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline btn-large">Email me</a>
           <div class="contact-links">
             <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
             <a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
