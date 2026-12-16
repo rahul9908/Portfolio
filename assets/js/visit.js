@@ -6,10 +6,9 @@
   const NOTIFY_TO = 'rahultammalla@gmail.com';   // FormSubmit address or alias, e.g. 'you@example.com'
   const NAMES = {
     '/': 'Main portfolio (AI + Data)',
-    '/ai/': 'AI / FDE / GTM portfolio',
-    '/ml/': 'ML / Data Science portfolio',
+    '/ai/': 'AI / FDE portfolio',
     '/de/': 'Data Engineering portfolio',
-    '/da/': 'Data / Business Analyst portfolio',
+    '/da/': 'Data Analyst portfolio',
   };
 
   try {
