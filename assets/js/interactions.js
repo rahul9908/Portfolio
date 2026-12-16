@@ -1,4 +1,4 @@
-/* AI portfolio micro-interactions. Loaded after main.js on /ai/ only. */
+/* Micro-interactions: tab glide, magnetic buttons, skeleton handoff. Loaded after main.js. */
 (() => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

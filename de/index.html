@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="mi">
 <head>
   <meta charset="UTF-8">
   <meta name="robots" content="noindex">
@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/polish.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-X3T2V9K1VE"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X3T2V9K1VE');</script>
 </head>
@@ -63,12 +64,12 @@
     ============================================================ -->
     <section id="home" class="hero">
       <div class="hero-inner">
-        <p class="hero-kicker fade-up" style="--delay:80ms">Richmond, VA &middot; open to relocation</p>
+        <p class="hero-kicker fade-up" style="--delay:80ms">Based in Richmond, VA. Open to relocation.</p>
         <h1 class="hero-name fade-up" style="--delay:160ms">Rahul Tammalla<span class="dot">.</span></h1>
         <p class="hero-role fade-up" style="--delay:240ms">Data Engineer</p>
-        <p class="hero-desc fade-up" style="--delay:320ms">Building production ETL pipelines and cloud data infrastructure at enterprise scale: Airflow-orchestrated pipelines across Snowflake, Redshift, Databricks and AWS for <strong>Gilead Life Sciences</strong>, delivering analytics-ready data for reporting and ML consumers. M.S. Applied Data Science, Clarkson University (Merit Scholar).</p>
+        <p class="hero-desc fade-up" style="--delay:320ms">I build ETL pipelines and cloud data platforms. At Cognizant I ran Airflow pipelines across Snowflake, Redshift, Databricks and AWS for <strong>Gilead Life Sciences</strong>, loading 5M+ records a day. M.S. Applied Data Science, Clarkson University.</p>
         <div class="hero-cta fade-up" style="--delay:400ms">
-          <a href="#work" class="btn-primary">View my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          <a href="#work" class="btn-primary">View my work</a>
           <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline">Get in touch</a>
           <span class="hero-social">
             <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
@@ -115,7 +116,7 @@
           <div class="about-text reveal">
             <p>I build the data platforms other teams depend on. At Cognizant I built and ran production Airflow/SQL ETL on Snowflake, Databricks and AWS for <strong>Gilead Life Sciences</strong>, loading <strong>5M+ daily records</strong> and cutting pipeline failures 70% with automated retry logic and dependency-aware scheduling.</p>
             <p>Today I’m a Data Engineer Intern at <strong>BalanX Bio</strong> (NVIDIA Inception Program), building the ETL and event-driven memory pipeline behind a multi-modal LLM avatar. M.S. Applied Data Science, Clarkson University (GPA 3.8/4.0, Merit Scholar).</p>
-            <p>I care about the parts that decide whether a platform survives production: schema validation, idempotent loads, safe backfills, and migrations that never break a downstream dashboard.</p>
+            <p>What I focus on: schema checks, loads that can be re-run safely, and migrations that keep downstream dashboards working.</p>
             <ul class="about-tech-list">
               <li>Airflow / dbt</li>
               <li>PySpark / Databricks</li>
@@ -125,7 +126,7 @@
               <li>Python / SQL</li>
             </ul>
             <div class="about-chips">
-              <span><i class="fa-solid fa-location-dot"></i> Richmond, VA &middot; Local Candidate</span>
+              <span><i class="fa-solid fa-location-dot"></i> Richmond, VA</span>
             </div>
           </div>
           <div class="about-img reveal">
@@ -193,7 +194,7 @@
 
             <div class="exp-panel active" data-panel="balanx">
               <h3 class="exp-title">Data Engineer Intern <span class="exp-company">@ <a href="#" class="accent-link">BalanX Bio</a></span></h3>
-              <p class="exp-date">July 2026 &ndash; Present &middot; East Lansing, MI &middot; NVIDIA Inception Program</p>
+              <p class="exp-date">July 2026 &ndash; Present, East Lansing, MI (NVIDIA Inception Program)</p>
               <ul class="exp-bullets">
                 <li>Cut false-positive writes <strong>40%</strong> in an LLM avatar’s long-term memory system on AWS by gating writes into self-hosted mem0/Chroma.</li>
                 <li>Stopped malformed records from reaching downstream consumers by adding schema-validation checks to the ETL pipelines.</li>
@@ -205,7 +206,7 @@
 
             <div class="exp-panel" data-panel="clarkson">
               <h3 class="exp-title">Data Engineering Research Assistant <span class="exp-company">@ <a href="#" class="accent-link">Clarkson University</a></span></h3>
-              <p class="exp-date">January 2025 &ndash; June 2026 &middot; Potsdam, NY</p>
+              <p class="exp-date">January 2025 &ndash; June 2026, Potsdam, NY</p>
               <ul class="exp-bullets">
                 <li>Delivered <strong>70+</strong> validated features from <strong>20M+</strong> NEMSIS records through Python, SQL and PySpark pipelines for ML analysis.</li>
                 <li>Raised data completeness to <strong>95%</strong> for downstream ML by resolving <strong>1M+</strong> missing values through multivariate imputation.</li>
@@ -215,7 +216,7 @@
 
             <div class="exp-panel" data-panel="i4di">
               <h3 class="exp-title">Data Engineer Intern <span class="exp-company">@ <a href="#" class="accent-link">I4DI</a></span></h3>
-              <p class="exp-date">May 2025 &ndash; August 2025 &middot; Washington, DC</p>
+              <p class="exp-date">May 2025 &ndash; August 2025, Washington, DC</p>
               <ul class="exp-bullets">
                 <li>Lowered processing latency from <strong>5.1s</strong> to <strong>2.9s</strong> by redesigning batching and async loading in a Pandas/PyTorch GTE pipeline.</li>
                 <li>Improved retrieval Precision@K <strong>30%</strong> by rebuilding the embedding preprocessing that fed the semantic-search layer.</li>
@@ -225,7 +226,7 @@
 
             <div class="exp-panel" data-panel="cognizant">
               <h3 class="exp-title">Data Engineer <span class="exp-company">@ <a href="#" class="accent-link">Cognizant Technology Solutions</a></span></h3>
-              <p class="exp-date">October 2021 &ndash; August 2024 &middot; Remote &middot; Client: Gilead Life Sciences</p>
+              <p class="exp-date">October 2021 &ndash; August 2024, Remote, Client: Gilead Life Sciences</p>
               <ul class="exp-bullets">
                 <li>Loaded <strong>5M+</strong> daily records into Snowflake for Gilead Life Sciences via Airflow/SQL ETL on AWS with Databricks and PySpark.</li>
                 <li>Prevented duplicate and malformed rows in Snowflake with schema validation, deduplication and joins in Databricks/PySpark.</li>
@@ -246,7 +247,7 @@
     ============================================================ -->
     <section id="work" class="section section-light">
       <div class="container">
-        <h2 class="section-heading reveal"><span class="section-num">03.</span> Some Things I've Built</h2>
+        <h2 class="section-heading reveal"><span class="section-num">03.</span> Projects</h2>
 
         <div class="featured-list">
 
@@ -255,8 +256,8 @@
               <p class="fp-overline">Featured Project</p>
               <h3 class="fp-title"><a href="https://github.com/rahul9908/real-time-customer-analytics-lakehouse" target="_blank" rel="noopener">Customer Analytics Lakehouse</a></h3>
               <div class="fp-desc">
-                <p>Medallion-architecture lakehouse ingesting customer, commerce and clickstream data through PySpark and Delta Lake into dbt models, orchestrated with Airflow (MWAA in production) and provisioned with Terraform on AWS.</p>
-                <p>Built around what decides whether a platform survives production: source contracts, freshness gates and quarantine isolation, <strong>SCD Type 2</strong> snapshots preserving full history, plus distributed locking, idempotent operations and backfill support.</p>
+                <p>A lakehouse that loads customer, order and clickstream data with PySpark and Delta Lake, models it in dbt and runs on Airflow, with the AWS infrastructure defined in Terraform.</p>
+                <p>Bad records are quarantined before they reach reports, customer history is kept with <strong>SCD Type 2</strong> instead of being overwritten, and every load can be re-run or backfilled safely.</p>
               </div>
               <ul class="fp-tech"><li>PySpark</li><li>Delta Lake</li><li>dbt</li><li>Airflow</li><li>Snowflake</li><li>Terraform</li></ul>
               <div class="fp-links">
@@ -268,7 +269,7 @@
                 <div class="fp-img-placeholder">
                   <div class="fp-img-label" aria-hidden="true">
                     <i class="fa-solid fa-layer-group"></i>
-                    <span>Medallion &middot; SCD Type 2</span>
+                    <span>Medallion, SCD Type 2</span>
                   </div>
                 </div>
               </a>
@@ -280,7 +281,7 @@
               <p class="fp-overline">Featured Project</p>
               <h3 class="fp-title"><a href="https://github.com/rahul9908/DevOps-Agent-Swarm" target="_blank" rel="noopener">DevOps Agent Swarm</a></h3>
               <div class="fp-desc">
-                <p>Autonomous 6-agent swarm (Observer, Diagnoser, Remediator, Safety, Orchestrator, Learner) with LLM-powered root-cause diagnosis over NATS JetStream. Incident remediation via FSM with human-in-the-loop approval gates across complex failure scenarios.</p>
+                <p>Six AI agents (Observer, Diagnoser, Remediator, Safety, Orchestrator, Learner) that detect outages, use an LLM to find the root cause, and propose a fix that a human approves before it runs. The agents talk to each other over NATS JetStream.</p>
               </div>
               <ul class="fp-tech">
                 <li>LangGraph</li><li>NATS JetStream</li><li>FastAPI</li><li>Docker</li><li>Gemini</li>
@@ -306,7 +307,7 @@
               <p class="fp-overline">Featured Project</p>
               <h3 class="fp-title"><a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener">Hybrid Support Search</a></h3>
               <div class="fp-desc">
-                <p>Production-grade retrieval service fusing BM25 lexical search with dense embeddings and cross-encoder reranking over a support knowledge base. Immutable checksummed index bundles, quality gates blocking degraded releases, and full observability via Prometheus and MLflow.</p>
+                <p>Support search that combines keyword search (BM25), semantic search and a reranking model. A release is blocked automatically if search quality drops, and the service is monitored with Prometheus and MLflow.</p>
               </div>
               <ul class="fp-tech">
                 <li>FAISS</li><li>Sentence Transformers</li><li>FastAPI</li><li>PostgreSQL</li><li>Kubernetes</li>
@@ -329,7 +330,7 @@
 
         </div>
 
-        <h3 class="other-heading reveal">Other Noteworthy Projects</h3>
+        <h3 class="other-heading reveal">More projects</h3>
         <div class="other-grid">
 
           <div class="other-card reveal">
@@ -339,7 +340,7 @@
               </div>
             </div>
             <h4 class="card-title">Multimodal AI Learning &amp; Assessment Platform</h4>
-            <p class="card-desc">Turns any PDF into an LLM-written quiz for about $0.001 each, with a FastAPI backend, a React front end and prompt-injection defenses.</p>
+            <p class="card-desc">Upload a PDF and get an LLM-written quiz with answers and explanations, for about $0.001 per quiz. Built with FastAPI and React, with defenses against prompt injection.</p>
             <ul class="card-tech"><li>LLM</li><li>FastAPI</li><li>React</li><li>Prompt Security</li></ul>
           </div>
 
@@ -349,8 +350,8 @@
                 <a href="https://recall-memory-three.vercel.app" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
               </div>
             </div>
-            <h4 class="card-title">Recall &mdash; AI Memory Layer</h4>
-            <p class="card-desc">Mobile-first memory app with an on-device engine: rule-based entity extraction, sparse vector embeddings with concept expansion, cosine-similarity retrieval and source-grounded answers, plus a force-directed (Fruchterman&ndash;Reingold) knowledge graph. Provider-agnostic AI layer, ready to integrate with LLMs (Claude, Gemini or Codex) and connectable to any type of database (PostgreSQL, MongoDB, DynamoDB, Pinecone, pgvector).</p>
+            <h4 class="card-title">Recall: AI Memory Layer</h4>
+            <p class="card-desc">Mobile web app for saving notes, photos and voice memos and asking questions about them. Answers come only from what you saved, with sources. Ready to plug in Claude, Gemini or Codex, and to connect to SQL, NoSQL or vector databases.</p>
             <ul class="card-tech"><li>TypeScript</li><li>Embeddings</li><li>Semantic Search</li><li>React</li><li>Vitest</li></ul>
           </div>
 
@@ -361,7 +362,7 @@
               </div>
             </div>
             <h4 class="card-title">Revenue &amp; Retention Analytics</h4>
-            <p class="card-desc">End-to-end analytics platform over 125K orders — $26.76M revenue reconciled to $0.00 variance, 92.8% forecast accuracy, and a Power BI + Streamlit reporting layer.</p>
+            <p class="card-desc">Analytics over 125K orders: $26.76M in revenue fully reconciled against Excel, a revenue forecast with R&sup2; 0.928, and Power BI and Streamlit dashboards.</p>
             <ul class="card-tech"><li>dbt</li><li>Power BI</li><li>Streamlit</li><li>Python</li></ul>
           </div>
 
@@ -372,7 +373,7 @@
               </div>
             </div>
             <h4 class="card-title">NYC Public Safety Analytics</h4>
-            <p class="card-desc">25GB+ NYC 311/NYPD dataset processed with Python/SQL — 12+ spatial safety patterns at 82%+ accuracy, surfaced via Folium maps and a FastAPI dashboard.</p>
+            <p class="card-desc">Processed 25GB+ of NYC 311 and NYPD data with Python and SQL and found 12+ spatial safety patterns, shown in Folium maps and a FastAPI dashboard.</p>
             <ul class="card-tech"><li>Python</li><li>SQL</li><li>FastAPI</li><li>Folium</li></ul>
           </div>
 
@@ -383,7 +384,7 @@
               </div>
             </div>
             <h4 class="card-title">Reporting Governance Modernization</h4>
-            <p class="card-desc">Replaced fragmented spreadsheet reporting with a governed, certified Power BI product — cut reporting cycle 5 days &rarr; 2 and released ~$69K in annual capacity.</p>
+            <p class="card-desc">Replaced scattered department spreadsheets with one governed Power BI report. The reporting cycle went from 5 days to 2, freeing about $69K of staff time a year.</p>
             <ul class="card-tech"><li>Power BI</li><li>DAX</li><li>SQL</li></ul>
           </div>
 
@@ -394,7 +395,7 @@
               </div>
             </div>
             <h4 class="card-title">Home Depot Financial Analysis</h4>
-            <p class="card-desc">SEC XBRL data pipeline feeding an Excel/Power BI valuation model — margin, ROIC, and acquisition-adjusted growth analysis behind a hold/monitor recommendation.</p>
+            <p class="card-desc">Pulled Home Depot&rsquo;s SEC filings into an Excel and Power BI model to analyze margins, ROIC and growth, ending in a hold/monitor recommendation.</p>
             <ul class="card-tech"><li>Python</li><li>Power BI</li><li>Excel</li><li>SEC API</li></ul>
           </div>
 
@@ -405,7 +406,7 @@
               </div>
             </div>
             <h4 class="card-title">US Accident Insights</h4>
-            <p class="card-desc">Geospatial + temporal analysis of 4.2M+ traffic records in R — reproducible Markdown workflows surfacing key risk patterns.</p>
+            <p class="card-desc">Location and time analysis of 4.2M+ US traffic records in R, with reproducible R Markdown reports.</p>
             <ul class="card-tech"><li>R</li><li>ggplot2</li><li>Statistical Analysis</li></ul>
           </div>
 
@@ -414,7 +415,7 @@
         <div class="research-note reveal">
           <p class="research-label"><i class="fa-solid fa-flask"></i> Research</p>
           <h4 class="research-title">Modeling Human Preference Signals in LLM Pairwise Evaluations</h4>
-          <p class="research-meta">Clarkson University &middot; 2026</p>
+          <p class="research-meta">Clarkson University, 2026</p>
           <p class="research-desc">Analyzed <strong>98K crowdsourced evaluation records</strong> with statistical feature selection, identifying response verbosity as the dominant predictor of human preference and surfacing systematic bias in benchmark scoring.</p>
         </div>
 
@@ -432,7 +433,7 @@
 
           <div class="skill-category">
             <p class="skill-cat-label">Cloud &amp; Data Engineering</p>
-            <div class="skill-tags"><span>AWS (S3 &middot; Glue &middot; EMR &middot; Lambda)</span><span>Snowflake</span><span>Redshift</span><span>Databricks</span><span>Airflow</span><span>dbt</span><span>PySpark</span><span>ETL / ELT</span><span>NATS JetStream</span></div>
+            <div class="skill-tags"><span>AWS (S3, Glue, EMR, Lambda)</span><span>Snowflake</span><span>Redshift</span><span>Databricks</span><span>Airflow</span><span>dbt</span><span>PySpark</span><span>ETL / ELT</span><span>NATS JetStream</span></div>
           </div>
 
           <div class="skill-category">
@@ -461,8 +462,8 @@
         <div class="certs-row reveal">
           <p class="certs-label">Certifications</p>
           <div class="certs-list">
-            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> Databricks Performance Optimization &mdash; Databricks Academy &middot; Oct 2026</span>
-            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> AI Fluency Framework &amp; Foundations &mdash; Anthropic &middot; Jun 2026</span>
+            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> Databricks Performance Optimization, Databricks Academy, Oct 2026</span>
+            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> AI Fluency Framework &amp; Foundations, Anthropic, Jun 2026</span>
           </div>
         </div>
 
@@ -479,7 +480,7 @@
           <p class="contact-overline">05. What's Next?</p>
           <h2 class="contact-heading">Get In Touch.</h2>
           <p class="contact-desc">I'm open to Data Engineer roles. If you have a question, an opportunity, or a pipeline that keeps breaking, my inbox is always open.</p>
-          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline btn-large">Say Hello &#8594;</a>
+          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline btn-large">Email me</a>
           <div class="contact-links">
             <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
             <a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
@@ -504,6 +505,7 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/interactions.js"></script>
   <script src="../assets/js/visit.js" defer></script>
 </body>
 </html>

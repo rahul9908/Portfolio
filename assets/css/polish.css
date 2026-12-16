@@ -1,5 +1,4 @@
-/* AI portfolio polish: removes generated-looking patterns, keeps the layout and theme.
-   Loaded after style.css on /ai/ only. */
+/* Polish layer: removes generated-looking patterns, keeps the layout and theme. Loaded after style.css. */
 
 /* Glows and gradient spotlights out */
 .hero::after, .contact-section::before { display: none; }
@@ -69,3 +68,6 @@
 @media (prefers-reduced-motion: reduce) {
   .mi .frame-skeleton { animation: none; }
 }
+
+/* Project panel labels in sentence case */
+.fp-img-label span { text-transform: none; letter-spacing: 0; font-family: var(--font-sans); font-size: 15px; }
