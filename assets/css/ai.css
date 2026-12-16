@@ -32,3 +32,40 @@
 .reveal { opacity: 1; transform: none; transition: none; }
 .fade-up { animation: none; }
 .tab-indicator { transition: none; }
+
+/* ---------- Micro-interactions ---------- */
+
+/* Tab pill glide: the leading edge moves first, the trailing edge catches up (driven by ai.js) */
+.mi .tab-indicator { transition: top .18s var(--ease), height .18s var(--ease), left .18s var(--ease), width .18s var(--ease); }
+
+/* Magnetic buttons: the label leans a little further than the button */
+.mi .magnetic { transition: transform .35s var(--ease); will-change: transform; }
+.mi .magnetic .mag-label { display: inline-block; transition: transform .35s var(--ease); }
+.mi .magnetic.is-pulling, .mi .magnetic.is-pulling .mag-label { transition-duration: .08s; }
+
+/* Skeleton handoff: the shimmer fades into the loaded frame, no hard swap */
+.mi .world-frame, .mi .phone-frame { position: relative; }
+.mi .frame-skeleton {
+  position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(100deg, #15151a 30%, #22222a 50%, #15151a 70%) 0 0 / 300% 100%;
+  animation: shimmer 1.6s linear infinite; transition: opacity .7s var(--ease);
+}
+.mi .phone-frame .frame-skeleton { inset: 10px; border-radius: 36px; }
+.mi .frame-ready .frame-skeleton { opacity: 0; }
+.mi .world-frame .world-iframe, .mi .phone-frame .world-iframe { opacity: 0; transition: opacity .7s var(--ease); }
+.mi .frame-ready .world-iframe { opacity: 1; }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -50% 0; } }
+
+/* Origin-aware menu: the phone menu grows out of the button that opened it */
+@media (max-width: 820px) {
+  .mi .drawer {
+    inset: 0; width: 100%; border-left: 0; transform: none;
+    clip-path: circle(0 at calc(100% - 42px) 34px);
+    transition: clip-path .45s var(--ease), visibility .45s;
+  }
+  .mi .drawer.open { clip-path: circle(150% at calc(100% - 42px) 34px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mi .frame-skeleton { animation: none; }
+}
