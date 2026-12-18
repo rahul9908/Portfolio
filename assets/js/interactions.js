@@ -56,3 +56,14 @@
     });
   });
 })();
+
+// Intro video: swap the thumbnail for the YouTube player on click
+document.querySelectorAll('.intro-play').forEach(btn => btn.addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.video}?autoplay=1&rel=0`;
+  f.title = btn.getAttribute('aria-label').replace('Play ', '');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen = true;
+  btn.replaceWith(f);
+  f.focus();
+}));
