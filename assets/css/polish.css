@@ -72,12 +72,18 @@
 /* Project panel labels in sentence case */
 .fp-img-label span { text-transform: none; letter-spacing: 0; font-family: var(--font-sans); font-size: 15px; }
 
-/* Intro video (AI site): thumbnail first, YouTube loads on click */
-.intro-section { padding-bottom: clamp(48px, 6vw, 80px); }
-.intro-video { max-width: 860px; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid var(--dark-border); background: #000; }
+/* Intro video (AI site): small card in the hero, YouTube loads on click */
+.hero-video { position: absolute; right: max(var(--gutter), calc((100vw - 1120px) / 2 + var(--gutter))); bottom: 56px; width: 300px; z-index: 2; }
+.intro-video { aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; border: 1px solid var(--dark-border); background: #000; box-shadow: 0 24px 50px -24px rgba(0, 0, 0, .8); }
 .intro-play { position: relative; display: block; width: 100%; height: 100%; cursor: pointer; }
 .intro-play img { width: 100%; height: 100%; object-fit: cover; }
-.intro-play-icon { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 76px; height: 76px; display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: #fff; font-size: 26px; transition: background .2s; }
-.intro-play-icon i { margin-left: 4px; }
+.intro-play-icon { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: #fff; font-size: 18px; transition: background .2s; }
+.intro-play-icon i { margin-left: 3px; }
 .intro-play:hover .intro-play-icon { background: var(--accent-ink); }
 .intro-video iframe { width: 100%; height: 100%; border: 0; display: block; }
+.hero-video-caption { margin-top: 10px; font-size: 13px; color: var(--text-inv-3); }
+@media (max-width: 1180px) {
+  .hero-video { position: static; width: min(calc(100% - 2 * var(--gutter)), 420px); margin: 40px var(--gutter) 0; }
+}
+@media (max-width: 1180px) and (min-width: 1px) { .hero { flex-direction: column; align-items: stretch; justify-content: center; } }
+@media (min-width: 1181px) { .mi .hero-desc { max-width: min(62ch, calc(100% - 360px)); } }
