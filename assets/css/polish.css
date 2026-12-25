@@ -87,3 +87,29 @@
 }
 @media (max-width: 1180px) and (min-width: 1px) { .hero { flex-direction: column; align-items: stretch; justify-content: center; } }
 @media (min-width: 1181px) { .mi .hero-desc { max-width: min(62ch, calc(100% - 360px)); } }
+
+/* Same colours, used with restraint: neutral warm greys instead of purple-tinted ones,
+   indigo kept for the few things that should stand out (name period, primary buttons,
+   active tab, links, stat suffixes). */
+:root {
+  --text-inv-2: #b5b2ab;
+  --text-inv-3: #8d8a84;
+  --accent-tint: rgba(255, 255, 255, .05);
+}
+.section-light { --accent-tint: rgba(17, 17, 17, .05); }
+.exp-tab.active { color: var(--text-inv); background: rgba(255, 255, 255, .04); }
+.world-tech-tags li { color: var(--text-inv-2); background: transparent; border-color: var(--dark-border); }
+.world-desc strong { color: var(--text-inv); }
+.rag-num, .skill-cat-label { color: var(--text-inv-3); }
+.skill-cat-label { color: var(--text-inv); }
+.about-tech-list li::before, .exp-bullets li::before { color: var(--text-inv-3); }
+.section-light .about-tech-list li::before { color: var(--text-3); }
+.about-chips i, .cert-chip i { color: var(--text-3); }
+.cert-chip i { color: var(--text-inv-3); }
+.fp-img-label i { color: var(--text-inv-2); border-color: var(--dark-border); }
+.fp-img-placeholder::after { -webkit-text-stroke-color: rgba(255, 255, 255, .14); }
+.fp-image a:hover .fp-img-placeholder::after { -webkit-text-stroke-color: var(--accent-2); }
+.card-links a:hover, .fp-links a:hover { color: var(--accent-ink); }
+.skill-tags span:hover { border-color: rgba(255, 255, 255, .25); }
+.build-card:hover { border-color: rgba(255, 255, 255, .2); }
+.other-card:hover { border-color: rgba(17, 17, 17, .22); }
