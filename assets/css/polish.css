@@ -113,3 +113,6 @@
 .skill-tags span:hover { border-color: rgba(255, 255, 255, .25); }
 .build-card:hover { border-color: rgba(255, 255, 255, .2); }
 .other-card:hover { border-color: rgba(17, 17, 17, .22); }
+
+/* Keep the full name on screen on phones */
+@media (max-width: 480px) { .hero-name { font-size: min(10.4vw, 3rem); } }

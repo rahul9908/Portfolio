@@ -9,6 +9,8 @@
     '/ai/': 'AI / FDE portfolio',
     '/de/': 'Data Engineering portfolio',
     '/da/': 'Data Analyst portfolio',
+    '/ml/': 'Data Science portfolio',
+    '/qa/': 'QA portfolio',
   };
 
   try {

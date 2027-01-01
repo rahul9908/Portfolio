@@ -1,14 +1,494 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="mi">
 <head>
   <meta charset="UTF-8">
   <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahul Tammalla – Data Scientist building predictive models, statistical tests and the data pipelines behind them.">
   <title>Rahul Tammalla</title>
-  <meta http-equiv="refresh" content="0; url=../">
-  <link rel="canonical" href="../">
-  <script>location.replace('../' + location.hash);</script>
+  <link rel="icon" type="image/png" href="../assets/logo/NN2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/polish.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X3T2V9K1VE"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X3T2V9K1VE');</script>
 </head>
 <body>
-  <p><a href="../">Continue to Rahul Tammalla's portfolio</a></p>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="nav" id="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <a href="./" class="nav-logo">RT<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <span class="btn-outline btn-disabled" aria-disabled="true">Resume</span>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <i class="fa-solid fa-bars" id="hamIcon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-label="Menu">
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="drawer-nav">
+      <ol>
+        <li><a href="#about" class="drawer-link"><span>01.</span> About</a></li>
+        <li><a href="#experience" class="drawer-link"><span>02.</span> Experience</a></li>
+        <li><a href="#work" class="drawer-link"><span>03.</span> Work</a></li>
+        <li><a href="#contact" class="drawer-link"><span>04.</span> Contact</a></li>
+      </ol>
+      <span class="btn-outline drawer-resume btn-disabled" aria-disabled="true">Resume</span>
+    </nav>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main">
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <p class="hero-kicker fade-up" style="--delay:80ms">Based in Richmond, VA. Open to relocation.</p>
+        <h1 class="hero-name fade-up" style="--delay:160ms">Rahul Tammalla<span class="dot">.</span></h1>
+        <p class="hero-role fade-up" style="--delay:240ms">Data Scientist</p>
+        <p class="hero-desc fade-up" style="--delay:320ms">I build predictive models, statistical tests and the data pipelines behind them, from feature engineering through validation, deployment and monitoring. Right now I'm at BalanX Bio, working on the memory of an AI wellness chatbot. M.S. Applied Data Science, Clarkson University.</p>
+        <div class="hero-cta fade-up" style="--delay:400ms">
+          <a href="#work" class="btn-primary">View my work</a>
+          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline">Get in touch</a>
+          <span class="hero-social">
+            <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </span>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll to About">Scroll</a>
+    </section>
+
+    <!-- STATS STRIP -->
+    <div class="stats-strip">
+      <div class="stats-inner">
+        <div class="stat">
+          <p class="stat-val"><span class="stat-num" data-target="20">0</span><span class="stat-suf">M+</span></p>
+          <p class="stat-label">records modeled</p>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <p class="stat-val"><span class="stat-num" data-target="70">0</span><span class="stat-suf">+</span></p>
+          <p class="stat-label">features engineered</p>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <p class="stat-val"><span class="stat-num" data-target="40">0</span><span class="stat-suf">%</span></p>
+          <p class="stat-label">false positives cut</p>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <p class="stat-val"><span class="stat-num" data-target="30">0</span><span class="stat-suf">%</span></p>
+          <p class="stat-label">Precision@K lift</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section id="about" class="section section-light">
+      <div class="container">
+        <h2 class="section-heading reveal"><span class="section-num">01.</span> About Me</h2>
+        <div class="about-inner">
+          <div class="about-text reveal">
+            <p>I'm a Data Scientist at <strong>BalanX Bio</strong>, deciding which emotional signals an AI wellness chatbot should remember and testing which ranking approach recalls them best.</p>
+            <p>At Clarkson I engineered 70+ features over <strong>20M+ NEMSIS emergency records</strong> and found 15 factors that significantly delay 911 dispatch. Before that I spent three years as a data engineer at Cognizant, so I can build the pipelines my models depend on. M.S. Applied Data Science, Clarkson University (GPA 3.8, Merit Scholar).</p>
+            <p>I compare every model against a real baseline, and I say so when the simpler one wins.</p>
+            <ul class="about-tech-list">
+              <li>Python / SQL / R</li>
+              <li>scikit-learn / XGBoost</li>
+              <li>PyTorch / Embeddings</li>
+              <li>A/B &amp; Hypothesis Testing</li>
+              <li>MLflow / FastAPI</li>
+              <li>Tableau / Power BI</li>
+            </ul>
+            <div class="about-chips">
+              <span><i class="fa-solid fa-location-dot"></i> Richmond, VA</span>
+            </div>
+          </div>
+          <div class="about-img reveal">
+            <div class="img-wrapper">
+              <img src="../assets/images/about/PROFILEphoto.png" alt="Rahul Tammalla">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         WHAT I DO
+    ============================================================ -->
+    <section class="section section-dark build-section">
+      <div class="container">
+        <h2 class="section-heading reveal" style="color: var(--text-inv);">What I Do</h2>
+        <div class="build-grid">
+
+          <div class="build-card reveal">
+            <div class="build-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Predictive Modeling</h3>
+            <p>Classification, forecasting and anomaly detection with scikit-learn, XGBoost and LightGBM, validated with k-fold CV and explained with SHAP.</p>
+          </div>
+
+          <div class="build-card reveal">
+            <div class="build-icon"><i class="fa-solid fa-flask"></i></div>
+            <h3>Statistics &amp; Experiments</h3>
+            <p>Hypothesis tests and A/B tests that show whether an effect is real before anyone acts on it.</p>
+          </div>
+
+          <div class="build-card reveal">
+            <div class="build-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>Feature Engineering</h3>
+            <p>Turning messy records into model-ready data: multivariate imputation, time and location features, and SQL business-rule checks.</p>
+          </div>
+
+          <div class="build-card reveal">
+            <div class="build-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3>Embeddings &amp; Retrieval</h3>
+            <p>Embedding and ranking models scored on Recall@K, MRR and nDCG, with every run logged in MLflow.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         EXPERIENCE
+    ============================================================ -->
+    <section id="experience" class="section section-dark">
+      <div class="container">
+        <h2 class="section-heading reveal"><span class="section-num">02.</span> Where I've Worked</h2>
+        <div class="exp-container reveal">
+          <div class="exp-tabs" role="tablist" aria-label="Employers">
+            <button class="exp-tab active" data-tab="balanx" role="tab">BalanX Bio</button>
+            <button class="exp-tab" data-tab="clarkson" role="tab">Clarkson</button>
+            <button class="exp-tab" data-tab="i4di" role="tab">I4DI</button>
+            <button class="exp-tab" data-tab="cognizant" role="tab">Cognizant</button>
+            <div class="tab-indicator" aria-hidden="true"></div>
+          </div>
+          <div class="exp-panels">
+
+            <div class="exp-panel active" data-panel="balanx">
+              <h3 class="exp-title">Data Scientist <span class="exp-company">@ BalanX Bio</span></h3>
+              <p class="exp-date">July 2026 &ndash; Present, East Lansing, MI (NVIDIA Inception Program)</p>
+              <ul class="exp-bullets">
+                <li>Built long-term memory for an AI wellness chatbot on Azure that saves only repeated feelings, cutting false positives <strong>40%</strong>.</li>
+                <li>Made the chatbot recall the right memories <strong>20%</strong> more often after testing <strong>5</strong> ranking approaches over <strong>4</strong> design rounds.</li>
+                <li>Stopped one-time emotional spikes from becoming memories by clustering signals on VAD distance and cosine similarity first.</li>
+                <li>Kept old, resolved memories from coming back by ranking on meaning, emotional match and time decay, not similarity alone.</li>
+                <li>Ran an A/B test of two prompt/model versions in the wellness chatbot, choosing the winner on memory and answer accuracy.</li>
+              </ul>
+            </div>
+
+            <div class="exp-panel" data-panel="clarkson">
+              <h3 class="exp-title">Statistical Research Assistant <span class="exp-company">@ Clarkson University</span></h3>
+              <p class="exp-date">September 2024 &ndash; June 2026, Potsdam, NY</p>
+              <ul class="exp-bullets">
+                <li>Found <strong>15</strong> factors that significantly delay 911 dispatch, using EDA and hypothesis testing on <strong>20M+</strong> NEMSIS records.</li>
+                <li>Engineered <strong>70+</strong> features in Python/SQL and filled <strong>1M+</strong> missing values with multivariate imputation to prepare model data.</li>
+                <li>Trained Random Forest, XGBoost, LightGBM and SVM on Google Cloud, validated with k-fold CV and explained with SHAP.</li>
+              </ul>
+            </div>
+
+            <div class="exp-panel" data-panel="i4di">
+              <h3 class="exp-title">Data Science Intern <span class="exp-company">@ I4DI</span></h3>
+              <p class="exp-date">May 2025 &ndash; August 2025, Washington, DC</p>
+              <ul class="exp-bullets">
+                <li>Lowered embedding time from <strong>5.1s</strong> to <strong>2.9s</strong> and raised Precision@K <strong>30%</strong> by batching GTE model runs in PyTorch.</li>
+                <li>Served a Mistral survey generator to a Rails app through a FastAPI service, removing <strong>90%</strong> of manual survey writing.</li>
+                <li>Compared retrieval experiments fairly by scoring every run on Recall@K, MRR and nDCG and logging it in MLflow.</li>
+              </ul>
+            </div>
+
+            <div class="exp-panel" data-panel="cognizant">
+              <h3 class="exp-title">Data Engineer <span class="exp-company">@ Cognizant Technology Solutions</span></h3>
+              <p class="exp-date">October 2021 &ndash; August 2024, Remote, Client: Gilead Life Sciences</p>
+              <ul class="exp-bullets">
+                <li>Loaded <strong>5M+</strong> records a day into Snowflake through data pipelines on AWS, Databricks and PySpark (validation, deduplication).</li>
+                <li>Reduced pipeline failures <strong>70%</strong> by adding validation checks and anomaly alerts to the Airflow jobs that feed analytics.</li>
+                <li>Gave downstream models clean, consistent inputs by running SQL business-rule checks and aggregations in Snowflake.</li>
+                <li>Replaced manual status reporting with <strong>5+</strong> Tableau/Power BI monitoring dashboards for finance and operations KPIs.</li>
+                <li>Shortened query times for analytics consumers by tuning the Snowflake SQL queries that feed downstream models.</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         WORK / PROJECTS
+    ============================================================ -->
+    <section id="work" class="section section-light">
+      <div class="container">
+        <h2 class="section-heading reveal"><span class="section-num">03.</span> Projects</h2>
+
+        <div class="featured-list">
+
+          <div class="fp reveal">
+            <div class="fp-content">
+              <p class="fp-overline">Featured Project</p>
+              <h3 class="fp-title"><a href="https://github.com/Clarkson-Applied-Data-Science/IA626-NYC-Public-Safety-Behavioral-System-rahul-tammalla" target="_blank" rel="noopener">NYC Public Safety Behavioral System</a></h3>
+              <div class="fp-desc">
+                <p>Predicts next month&rsquo;s crime by area (<strong>R&sup2; 0.76</strong>) from <strong>18.9M</strong> NYC 311 service requests joined to NYPD records on a 100 by 100 city grid.</p>
+                <p>Flagged <strong>169</strong> unusual areas where complaints and crime don&rsquo;t match, with results served through FastAPI.</p>
+              </div>
+              <ul class="fp-tech"><li>Python</li><li>SQL</li><li>Machine Learning</li><li>FastAPI</li></ul>
+              <div class="fp-links">
+                <a href="https://github.com/Clarkson-Applied-Data-Science/IA626-NYC-Public-Safety-Behavioral-System-rahul-tammalla" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="fp-image">
+              <a href="https://github.com/Clarkson-Applied-Data-Science/IA626-NYC-Public-Safety-Behavioral-System-rahul-tammalla" target="_blank" rel="noopener" aria-label="NYC Public Safety Behavioral System on GitHub">
+                <div class="fp-img-placeholder">
+                  <div class="fp-img-label" aria-hidden="true">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>18.9M Service Requests</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="fp fp-reverse reveal">
+            <div class="fp-content">
+              <p class="fp-overline">Featured Project</p>
+              <h3 class="fp-title"><a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener">Hybrid Support Search</a></h3>
+              <div class="fp-desc">
+                <p>Support search that combines keyword search (BM25), semantic search and a reranking model. A GitHub Actions gate blocks any release where nDCG, MRR or P95 latency gets worse.</p>
+                <p>On 10 graded test queries, plain BM25 won (<strong>0.725 nDCG@3</strong>) over vector and hybrid search, so BM25 is what I chose. MLflow tracks the experiments and Prometheus monitors the service.</p>
+              </div>
+              <ul class="fp-tech"><li>BM25</li><li>FAISS</li><li>MLflow</li><li>FastAPI</li><li>Prometheus</li><li>GitHub Actions</li></ul>
+              <div class="fp-links">
+                <a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="fp-image">
+              <a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener" aria-label="Hybrid Support Search on GitHub">
+                <div class="fp-img-placeholder">
+                  <div class="fp-img-label" aria-hidden="true">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    <span>BM25, Vectors, Reranking</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="fp reveal">
+            <div class="fp-content">
+              <p class="fp-overline">Featured Project</p>
+              <h3 class="fp-title"><a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener">Customer Revenue &amp; Retention Analytics</a></h3>
+              <div class="fp-desc">
+                <p>Reconciled <strong>$26.76M</strong> in revenue to the cent across 125K synthetic orders, using SQL CTEs, window functions and Excel.</p>
+                <p>Cohort, RFM and customer value analysis in Power BI and Streamlit, plus hypothesis tests and a revenue forecast at <strong>R&sup2; 0.928</strong>.</p>
+              </div>
+              <ul class="fp-tech"><li>SQL</li><li>dbt</li><li>Power BI</li><li>Streamlit</li><li>Python</li></ul>
+              <div class="fp-links">
+                <a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="fp-image">
+              <a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener" aria-label="Customer Revenue &amp; Retention Analytics on GitHub">
+                <div class="fp-img-placeholder">
+                  <div class="fp-img-label" aria-hidden="true">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>$26.76M, Fully Reconciled</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="other-heading reveal">More projects</h3>
+        <div class="other-grid">
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/rahul9908/clinical-consent-NER-Project" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">Clinical Consent NER</h4>
+            <p class="card-desc">spaCy NER model that extracts 5 entity types from consent documents at 85% F1, plus a classifier that flags high-risk passages at 80%+ precision.</p>
+            <ul class="card-tech"><li>spaCy</li><li>Transformers</li><li>scikit-learn</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://rahul9908.github.io/escaperl-game/" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/rahul9908/escaperl-game" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">EscapeRL: Q-Learning Maze</h4>
+            <p class="card-desc">Interactive RL agent navigating a 15&times;15 dynamic maze with real-time training visualization and a live map editor. 80%+ policy convergence.</p>
+            <ul class="card-tech"><li>React</li><li>Q-Learning</li><li>JavaScript</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/rahul9908/saas-fpa-financial-model" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">SaaS FP&amp;A Control Tower</h4>
+            <p class="card-desc">48-month SaaS budget and forecast model tracking MRR, retention and LTV/CAC, with a Monte Carlo simulation of cash runway.</p>
+            <ul class="card-tech"><li>Python</li><li>Excel</li><li>Power BI</li><li>SQLite</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/rahul9908/NewsScraper" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">News Scraper &amp; Summarizer</h4>
+            <p class="card-desc">Classifies news articles with DistilBERT and summarizes them with T5, in a Streamlit app.</p>
+            <ul class="card-tech"><li>DistilBERT</li><li>T5</li><li>Streamlit</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/rahul9908/US-Accident-Insights" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">US Accident Insights</h4>
+            <p class="card-desc">Location and time analysis of US traffic accident records in R, with reproducible R Markdown reports.</p>
+            <ul class="card-tech"><li>R</li><li>ggplot2</li><li>Statistical Analysis</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/rahul9908/QuizMaster" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">Multimodal AI Learning &amp; Assessment Platform</h4>
+            <p class="card-desc">Turns any PDF into an LLM-written quiz for about $0.001, with spend caps, model fallback, injection guardrails and about 290 automated tests.</p>
+            <ul class="card-tech"><li>LLM</li><li>FastAPI</li><li>React</li><li>pytest</li><li>Guardrails</li></ul>
+          </div>
+
+        </div>
+
+        <div class="research-note reveal">
+          <p class="research-label"><i class="fa-solid fa-flask"></i> Research</p>
+          <h4 class="research-title">Modeling Human Preference Signals in LLM Pairwise Evaluations</h4>
+          <p class="research-meta">Clarkson University, 2026</p>
+          <p class="research-desc">Analyzed <strong>98K crowdsourced evaluation records</strong> with statistical feature selection, identifying response verbosity as the dominant predictor of human preference and surfacing systematic bias in benchmark scoring.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SKILLS
+    ============================================================ -->
+    <section id="skills" class="section section-dark">
+      <div class="container">
+        <h2 class="section-heading reveal"><span class="section-num">04.</span> Skills &amp; Technologies</h2>
+        <div class="skills-block reveal">
+
+          <div class="skill-category">
+            <p class="skill-cat-label">Core ML &amp; Statistics</p>
+            <div class="skill-tags"><span>Python</span><span>SQL</span><span>R</span><span>A/B Testing</span><span>Causal Inference</span><span>Hypothesis Testing</span><span>Feature Engineering</span><span>Anomaly Detection</span><span>Clustering</span><span>Forecasting</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>SHAP</span><span>Pandas</span><span>PostgreSQL</span></div>
+          </div>
+
+          <div class="skill-category">
+            <p class="skill-cat-label">Deep Learning, Retrieval &amp; LLM</p>
+            <div class="skill-tags"><span>NLP</span><span>NER</span><span>PyTorch</span><span>FAISS</span><span>BM25</span><span>Reranking</span><span>Embeddings</span><span>RAG</span></div>
+          </div>
+
+          <div class="skill-category">
+            <p class="skill-cat-label">Data Analysis &amp; BI</p>
+            <div class="skill-tags"><span>EDA</span><span>Cohort Analysis</span><span>Customer Value (CLV)</span><span>Ranking Metrics</span><span>ROC-AUC</span><span>k-fold CV</span><span>Tableau</span><span>Power BI</span><span>Streamlit</span></div>
+          </div>
+
+          <div class="skill-category">
+            <p class="skill-cat-label">Cloud &amp; Data Infra</p>
+            <div class="skill-tags"><span>Model Deployment</span><span>MLOps</span><span>Drift Monitoring</span><span>Feature Stores</span><span>FastAPI</span><span>MLflow</span><span>Kubernetes (AKS)</span><span>AWS</span><span>Azure</span><span>GCP</span></div>
+          </div>
+
+        </div>
+
+        <!-- Certifications -->
+        <div class="certs-row reveal">
+          <p class="certs-label">Certifications</p>
+          <div class="certs-list">
+            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> Databricks Performance Optimization, Databricks Academy, Oct 2026</span>
+            <span class="cert-chip"><i class="fa-solid fa-certificate"></i> AI Fluency Framework &amp; Foundations, Anthropic, Jun 2026</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section id="contact" class="section section-dark contact-section">
+      <div class="container">
+        <div class="contact-inner reveal">
+          <p class="contact-overline">05. What's Next?</p>
+          <h2 class="contact-heading">Get In Touch.</h2>
+          <p class="contact-desc">I'm open to Data Scientist roles. If you have a question, an opportunity, or a dataset worth modeling, my inbox is always open.</p>
+          <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline btn-large">Email me</a>
+          <div class="contact-links">
+            <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/tammalla-rahul" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:rahultammalla1553@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Rahul Tammalla. All rights reserved.</p>
+      <p>Designed &amp; Built by <a href="https://github.com/rahul9908" target="_blank" rel="noopener" class="accent-link">Rahul Tammalla</a></p>
+      <p>Visits are logged with approximate location.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/interactions.js"></script>
+  <script src="../assets/js/visit.js" defer></script>
 </body>
 </html>

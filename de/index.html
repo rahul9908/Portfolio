@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rahul Tammalla &ndash; Data Engineer building production ETL pipelines and cloud data infrastructure on Airflow, Spark, Snowflake, Databricks and AWS.">
+  <meta name="description" content="Rahul Tammalla – Data Engineer building reliable ETL pipelines, data warehouses and quality controls on AWS, Azure, Snowflake and Databricks.">
   <title>Rahul Tammalla</title>
   <link rel="icon" type="image/png" href="../assets/logo/NN2.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,7 +67,7 @@
         <p class="hero-kicker fade-up" style="--delay:80ms">Based in Richmond, VA. Open to relocation.</p>
         <h1 class="hero-name fade-up" style="--delay:160ms">Rahul Tammalla<span class="dot">.</span></h1>
         <p class="hero-role fade-up" style="--delay:240ms">Data Engineer</p>
-        <p class="hero-desc fade-up" style="--delay:320ms">I build ETL pipelines and cloud data platforms. At Cognizant I ran Airflow pipelines across Snowflake, Redshift, Databricks and AWS for <strong>Gilead Life Sciences</strong>, loading 5M+ records a day. M.S. Applied Data Science, Clarkson University.</p>
+        <p class="hero-desc fade-up" style="--delay:320ms">I build ETL pipelines, data warehouses and the quality checks that keep them reliable. At Cognizant I ran Airflow pipelines on AWS, Snowflake and Databricks for <strong>Gilead Life Sciences</strong>, loading 5M+ records a day. M.S. Applied Data Science, Clarkson University.</p>
         <div class="hero-cta fade-up" style="--delay:400ms">
           <a href="#work" class="btn-primary">View my work</a>
           <a href="mailto:rahultammalla1553@gmail.com" class="btn-outline">Get in touch</a>
@@ -85,7 +85,7 @@
       <div class="stats-inner">
         <div class="stat">
           <p class="stat-val"><span class="stat-num" data-target="5">0</span><span class="stat-suf">M+</span></p>
-          <p class="stat-label">daily records pipelined</p>
+          <p class="stat-label">daily records loaded</p>
         </div>
         <div class="stat-div"></div>
         <div class="stat">
@@ -95,12 +95,12 @@
         <div class="stat-div"></div>
         <div class="stat">
           <p class="stat-val"><span class="stat-num" data-target="20">0</span><span class="stat-suf">M+</span></p>
-          <p class="stat-label">records processed</p>
+          <p class="stat-label">research records processed</p>
         </div>
         <div class="stat-div"></div>
         <div class="stat">
           <p class="stat-val"><span class="stat-num" data-target="95">0</span><span class="stat-suf">%</span></p>
-          <p class="stat-label">data completeness restored</p>
+          <p class="stat-label">data completeness reached</p>
         </div>
       </div>
     </div>
@@ -114,14 +114,14 @@
         <h2 class="section-heading reveal"><span class="section-num">01.</span> About Me</h2>
         <div class="about-inner">
           <div class="about-text reveal">
-            <p>I build the data platforms other teams depend on. At Cognizant I built and ran production Airflow/SQL ETL on Snowflake, Databricks and AWS for <strong>Gilead Life Sciences</strong>, loading <strong>5M+ daily records</strong> and cutting pipeline failures 70% with automated retry logic and dependency-aware scheduling.</p>
-            <p>Today I’m a Data Engineer at <strong>BalanX Bio</strong> (NVIDIA Inception Program), building the ETL and event-driven memory pipeline behind a multi-modal LLM avatar. M.S. Applied Data Science, Clarkson University (GPA 3.8/4.0, Merit Scholar).</p>
-            <p>What I focus on: schema checks, loads that can be re-run safely, and migrations that keep downstream dashboards working.</p>
+            <p>I build the data platforms other teams depend on. At Cognizant I ran production Airflow/SQL ETL on Snowflake, Databricks and AWS for <strong>Gilead Life Sciences</strong>, loading <strong>5M+ daily records</strong> and cutting pipeline failures 70% with validation checks and anomaly alerts.</p>
+            <p>Today I&rsquo;m a Data Engineer at <strong>BalanX Bio</strong> (NVIDIA Inception Program), building the event-driven ETL behind an AI wellness chatbot and moving its data from AWS to Azure. M.S. Applied Data Science, Clarkson University (GPA 3.8, Merit Scholar).</p>
+            <p>What I focus on: schema checks, source-to-target lineage, loads that can be re-run safely, and migrations that keep downstream dashboards working.</p>
             <ul class="about-tech-list">
               <li>Airflow / dbt</li>
               <li>PySpark / Databricks</li>
-              <li>Snowflake / Redshift</li>
-              <li>AWS (S3 / Glue / EMR / Lambda)</li>
+              <li>Snowflake / Delta Lake</li>
+              <li>AWS / Azure Data Factory</li>
               <li>Docker / Kubernetes / Terraform</li>
               <li>Python / SQL</li>
             </ul>
@@ -150,25 +150,25 @@
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-diagram-project"></i></div>
             <h3>ETL / ELT Pipelines</h3>
-            <p>Airflow-orchestrated pipelines on Snowflake, Redshift and Databricks with PySpark: incremental and idempotent, with retry logic and dependency-aware scheduling so failures recover on their own.</p>
+            <p>Airflow pipelines on Snowflake and Databricks with PySpark, monitored with validation checks and alerts so failures are caught early.</p>
           </div>
 
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-layer-group"></i></div>
             <h3>Lakehouse &amp; Modeling</h3>
-            <p>Medallion lakehouses on PySpark and Delta Lake, dbt models with dimensional modeling and SCD Type 2 history, provisioned with Terraform and deployed through CI/CD.</p>
+            <p>Medallion lakehouses on PySpark and Delta Lake, and dbt models with SCD Type 2 history, set up with Terraform.</p>
           </div>
 
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-bolt"></i></div>
             <h3>Event-Driven Pipelines</h3>
-            <p>Event-driven processing on Redis pub-sub and NATS JetStream, with async worker pools that keep heavy work off the request path.</p>
+            <p>Event-driven processing on Redis pub-sub and NATS JetStream, connecting pipeline layers without tight coupling.</p>
           </div>
 
           <div class="build-card reveal">
             <div class="build-icon"><i class="fa-solid fa-shield-halved"></i></div>
             <h3>Data Quality &amp; Contracts</h3>
-            <p>Data contracts, schema validation, deduplication, quarantine gates and row-count reconciliation, so malformed records never reach a downstream consumer.</p>
+            <p>Data contracts, schema validation, deduplication and SQL reconciliation, so malformed records never reach a downstream consumer.</p>
           </div>
 
         </div>
@@ -193,46 +193,46 @@
           <div class="exp-panels">
 
             <div class="exp-panel active" data-panel="balanx">
-              <h3 class="exp-title">Data Engineer <span class="exp-company">@ <a href="#" class="accent-link">BalanX Bio</a></span></h3>
+              <h3 class="exp-title">Data Engineer <span class="exp-company">@ BalanX Bio</span></h3>
               <p class="exp-date">July 2026 &ndash; Present, East Lansing, MI (NVIDIA Inception Program)</p>
               <ul class="exp-bullets">
-                <li>Cut false-positive writes <strong>40%</strong> in an LLM avatar’s long-term memory system on AWS by gating writes into self-hosted mem0/Chroma.</li>
+                <li>Connected the <strong>4</strong> pipeline layers through event-driven Redis pub-sub messages, keeping each user's session state in tinydb.</li>
                 <li>Stopped malformed records from reaching downstream consumers by adding schema-validation checks to the ETL pipelines.</li>
-                <li>Connected pipeline layers through an event-driven memory pipeline on Redis pub-sub with tinydb session state.</li>
                 <li>Ingested and cleaned <strong>3</strong> signal types (voice, facial expression, text) through production Python/SQL ETL pipelines.</li>
-                <li>Lifted retrieval relevance <strong>20%</strong> across <strong>5</strong> tested approaches, running async pattern-matching on a non-blocking worker pool.</li>
+                <li>Prevented <strong>40%</strong> of false-positive memory writes in an AI chatbot on Azure by checking each record before it is saved.</li>
+                <li>Migrated chatbot data and hosting from AWS to Azure (Data Factory, Cosmos DB, Blob Storage, AKS) with Terraform, lowering cost.</li>
               </ul>
             </div>
 
             <div class="exp-panel" data-panel="clarkson">
-              <h3 class="exp-title">Data Engineering Research Assistant <span class="exp-company">@ <a href="#" class="accent-link">Clarkson University</a></span></h3>
-              <p class="exp-date">January 2025 &ndash; June 2026, Potsdam, NY</p>
+              <h3 class="exp-title">Data Engineering Research Assistant <span class="exp-company">@ Clarkson University</span></h3>
+              <p class="exp-date">September 2024 &ndash; June 2026, Potsdam, NY</p>
               <ul class="exp-bullets">
-                <li>Delivered <strong>70+</strong> validated features from <strong>20M+</strong> NEMSIS records through Python, SQL and PySpark pipelines for ML analysis.</li>
+                <li>Delivered <strong>70+</strong> validated features from <strong>20M+</strong> NEMSIS records in Python, SQL and PySpark for models trained on Google Cloud.</li>
                 <li>Raised data completeness to <strong>95%</strong> for downstream ML by resolving <strong>1M+</strong> missing values through multivariate imputation.</li>
-                <li>Published analysis-ready data to Tableau via PostgreSQL, and QA-tested ERDPlus ER-diagram and SQL features.</li>
+                <li>Published analysis-ready data to Tableau via PostgreSQL and QA-tested the ERDPlus database-design tool for bugs.</li>
               </ul>
             </div>
 
             <div class="exp-panel" data-panel="i4di">
-              <h3 class="exp-title">Data Engineer Intern <span class="exp-company">@ <a href="#" class="accent-link">I4DI</a></span></h3>
+              <h3 class="exp-title">Data Engineer Intern <span class="exp-company">@ I4DI</span></h3>
               <p class="exp-date">May 2025 &ndash; August 2025, Washington, DC</p>
               <ul class="exp-bullets">
-                <li>Lowered processing latency from <strong>5.1s</strong> to <strong>2.9s</strong> by redesigning batching and async loading in a Pandas/PyTorch GTE pipeline.</li>
-                <li>Improved retrieval Precision@K <strong>30%</strong> by rebuilding the embedding preprocessing that fed the semantic-search layer.</li>
+                <li>Lowered processing time from <strong>5.1s</strong> to <strong>2.9s</strong> by redesigning batching and async loading in a Pandas/PyTorch embedding pipeline.</li>
+                <li>Automated <strong>90%</strong> of survey writing with a FastAPI service that feeds model output through a REST API into a Rails database.</li>
                 <li>Halved inference time (<strong>50%</strong>) for a multi-agent AI application by building a FAISS semantic-search index with Claude Code.</li>
               </ul>
             </div>
 
             <div class="exp-panel" data-panel="cognizant">
-              <h3 class="exp-title">Data Engineer <span class="exp-company">@ <a href="#" class="accent-link">Cognizant Technology Solutions</a></span></h3>
+              <h3 class="exp-title">Data Engineer <span class="exp-company">@ Cognizant Technology Solutions</span></h3>
               <p class="exp-date">October 2021 &ndash; August 2024, Remote, Client: Gilead Life Sciences</p>
               <ul class="exp-bullets">
-                <li>Loaded <strong>5M+</strong> daily records into Snowflake for Gilead Life Sciences via Airflow/SQL ETL on AWS with Databricks and PySpark.</li>
-                <li>Prevented duplicate and malformed rows in Snowflake with schema validation, deduplication and joins in Databricks/PySpark.</li>
-                <li>Reduced pipeline failures <strong>70%</strong> by adding automated retry logic and dependency-aware scheduling in Airflow.</li>
+                <li>Loaded <strong>5M+</strong> daily records into the Snowflake warehouse for Gilead via Airflow/SQL ETL on AWS, Databricks and PySpark.</li>
+                <li>Reduced pipeline failures <strong>70%</strong> by adding validation checks and anomaly alerts to the production Airflow pipelines.</li>
+                <li>Verified lineage and data integrity from Oracle source systems to Snowflake target tables with SQL reconciliation.</li>
+                <li>Removed duplicate and malformed rows in Snowflake with schema validation, deduplication and joins in Databricks/PySpark.</li>
                 <li>Kept downstream dashboards working through a schema migration by mapping fields and validating source/target data.</li>
-                <li>Replaced manual finance/ops reporting by delivering <strong>5+</strong> Tableau/Power BI dashboards on validated Snowflake tables.</li>
               </ul>
             </div>
 
@@ -257,7 +257,7 @@
               <h3 class="fp-title"><a href="https://github.com/rahul9908/real-time-customer-analytics-lakehouse" target="_blank" rel="noopener">Customer Analytics Lakehouse</a></h3>
               <div class="fp-desc">
                 <p>A lakehouse that loads customer, order and clickstream data with PySpark and Delta Lake, models it in dbt and runs on Airflow, with the AWS infrastructure defined in Terraform.</p>
-                <p>Bad records are quarantined before they reach reports, customer history is kept with <strong>SCD Type 2</strong> instead of being overwritten, and every load can be re-run or backfilled safely.</p>
+                <p>Data contracts quarantine bad records before they reach reports, customer history is kept with <strong>SCD Type 2</strong>, and every load can be re-run safely.</p>
               </div>
               <ul class="fp-tech"><li>PySpark</li><li>Delta Lake</li><li>dbt</li><li>Airflow</li><li>Snowflake</li><li>Terraform</li></ul>
               <div class="fp-links">
@@ -265,7 +265,7 @@
               </div>
             </div>
             <div class="fp-image">
-              <a href="https://github.com/rahul9908/real-time-customer-analytics-lakehouse" target="_blank" rel="noopener">
+              <a href="https://github.com/rahul9908/real-time-customer-analytics-lakehouse" target="_blank" rel="noopener" aria-label="Customer Analytics Lakehouse on GitHub">
                 <div class="fp-img-placeholder">
                   <div class="fp-img-label" aria-hidden="true">
                     <i class="fa-solid fa-layer-group"></i>
@@ -281,17 +281,16 @@
               <p class="fp-overline">Featured Project</p>
               <h3 class="fp-title"><a href="https://github.com/rahul9908/DevOps-Agent-Swarm" target="_blank" rel="noopener">DevOps Agent Swarm</a></h3>
               <div class="fp-desc">
-                <p>Six AI agents (Observer, Diagnoser, Remediator, Safety, Orchestrator, Learner) that detect outages, use an LLM to find the root cause, and propose a fix that a human approves before it runs. The agents talk to each other over NATS JetStream.</p>
+                <p>Six AI agents (Observer, Diagnoser, Remediator, Safety, Orchestrator, Learner) that diagnose simulated outages, follow runbooks and propose a fix that a human approves before it runs.</p>
+                <p>The agents talk over NATS JetStream across Python, Go and Node.js services, with Prometheus, Grafana and Loki for monitoring.</p>
               </div>
-              <ul class="fp-tech">
-                <li>LangGraph</li><li>NATS JetStream</li><li>FastAPI</li><li>Docker</li><li>Gemini</li>
-              </ul>
+              <ul class="fp-tech"><li>LangGraph</li><li>NATS JetStream</li><li>FastAPI</li><li>Go</li><li>Docker</li><li>Grafana</li></ul>
               <div class="fp-links">
                 <a href="https://github.com/rahul9908/DevOps-Agent-Swarm" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
             </div>
             <div class="fp-image">
-              <a href="https://github.com/rahul9908/DevOps-Agent-Swarm" target="_blank" rel="noopener">
+              <a href="https://github.com/rahul9908/DevOps-Agent-Swarm" target="_blank" rel="noopener" aria-label="DevOps Agent Swarm on GitHub">
                 <div class="fp-img-placeholder">
                   <div class="fp-img-label" aria-hidden="true">
                     <i class="fa-solid fa-network-wired"></i>
@@ -305,23 +304,22 @@
           <div class="fp reveal">
             <div class="fp-content">
               <p class="fp-overline">Featured Project</p>
-              <h3 class="fp-title"><a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener">Hybrid Support Search</a></h3>
+              <h3 class="fp-title"><a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener">Customer Revenue &amp; Retention Analytics</a></h3>
               <div class="fp-desc">
-                <p>Support search that combines keyword search (BM25), semantic search and a reranking model. A release is blocked automatically if search quality drops, and the service is monitored with Prometheus and MLflow.</p>
+                <p>Reconciled <strong>$26.76M</strong> in revenue to the cent across 125K synthetic orders, using SQL CTEs, window functions and Excel.</p>
+                <p>Cohort, RFM and customer value analysis in Power BI and Streamlit, plus hypothesis tests and a revenue forecast at <strong>R&sup2; 0.928</strong>.</p>
               </div>
-              <ul class="fp-tech">
-                <li>FAISS</li><li>Sentence Transformers</li><li>FastAPI</li><li>PostgreSQL</li><li>Kubernetes</li>
-              </ul>
+              <ul class="fp-tech"><li>SQL</li><li>dbt</li><li>Power BI</li><li>Streamlit</li><li>Python</li></ul>
               <div class="fp-links">
-                <a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
             </div>
             <div class="fp-image">
-              <a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener">
+              <a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener" aria-label="Customer Revenue &amp; Retention Analytics on GitHub">
                 <div class="fp-img-placeholder">
                   <div class="fp-img-label" aria-hidden="true">
-                    <i class="fa-solid fa-magnifying-glass-chart"></i>
-                    <span>Hybrid Retrieval + Ranking</span>
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>$26.76M, Fully Reconciled</span>
                   </div>
                 </div>
               </a>
@@ -336,12 +334,45 @@
           <div class="other-card reveal">
             <div class="card-top">
               <div class="card-links">
-                <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://github.com/rahul9908/hybrid-support-search" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">Hybrid Support Search</h4>
+            <p class="card-desc">Search over support articles with BM25, vectors and reranking. A GitHub Actions gate blocks releases that lower nDCG, MRR or P95 latency. BM25 won on 10 graded queries.</p>
+            <ul class="card-tech"><li>BM25</li><li>FAISS</li><li>MLflow</li><li>FastAPI</li><li>Prometheus</li><li>GitHub Actions</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/Clarkson-Applied-Data-Science/IA626-NYC-Public-Safety-Behavioral-System-rahul-tammalla" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">NYC Public Safety Behavioral System</h4>
+            <p class="card-desc">Predicts next month&rsquo;s crime by area (R&sup2; 0.76) from 18.9M NYC service requests and flags 169 unusual areas, served through FastAPI.</p>
+            <ul class="card-tech"><li>Python</li><li>SQL</li><li>Machine Learning</li><li>FastAPI</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/rahul9908/QuizMaster" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
             </div>
             <h4 class="card-title">Multimodal AI Learning &amp; Assessment Platform</h4>
-            <p class="card-desc">Upload a PDF and get an LLM-written quiz with answers and explanations, for about $0.001 per quiz. Built with FastAPI and React, with defenses against prompt injection.</p>
-            <ul class="card-tech"><li>LLM</li><li>FastAPI</li><li>React</li><li>Prompt Security</li></ul>
+            <p class="card-desc">Turns any PDF into an LLM-written quiz for about $0.001, with spend caps, model fallback, injection guardrails and about 290 automated tests.</p>
+            <ul class="card-tech"><li>LLM</li><li>FastAPI</li><li>React</li><li>pytest</li><li>Guardrails</li></ul>
+          </div>
+
+          <div class="other-card reveal">
+            <div class="card-top">
+              <div class="card-links">
+                <a href="https://github.com/rahul9908/enterprise-reporting-governance-modernization" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h4 class="card-title">Enterprise Reporting Governance &amp; Modernization</h4>
+            <p class="card-desc">Finance reporting case study: requirements, process maps, KPI owners and a governed Power BI design, passing 15 of 18 UAT tests.</p>
+            <ul class="card-tech"><li>Power BI</li><li>DAX</li><li>SQL</li><li>UAT</li></ul>
           </div>
 
           <div class="other-card reveal">
@@ -351,52 +382,8 @@
               </div>
             </div>
             <h4 class="card-title">Recall: AI Memory Layer</h4>
-            <p class="card-desc">Mobile web app for saving notes, photos and voice memos and asking questions about them. Answers come only from what you saved, with sources. Ready to plug in Claude, Gemini or Codex, and to connect to SQL, NoSQL or vector databases.</p>
-            <ul class="card-tech"><li>TypeScript</li><li>Embeddings</li><li>Semantic Search</li><li>React</li><li>Vitest</li></ul>
-          </div>
-
-          <div class="other-card reveal">
-            <div class="card-top">
-              <div class="card-links">
-                <a href="https://github.com/rahul9908/customer-revenue-retention-analytics" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-              </div>
-            </div>
-            <h4 class="card-title">Revenue &amp; Retention Analytics</h4>
-            <p class="card-desc">Analytics over 125K orders: $26.76M in revenue fully reconciled against Excel, a revenue forecast with R&sup2; 0.928, and Power BI and Streamlit dashboards.</p>
-            <ul class="card-tech"><li>dbt</li><li>Power BI</li><li>Streamlit</li><li>Python</li></ul>
-          </div>
-
-          <div class="other-card reveal">
-            <div class="card-top">
-              <div class="card-links">
-                <a href="https://github.com/rahul9908" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-              </div>
-            </div>
-            <h4 class="card-title">NYC Public Safety Analytics</h4>
-            <p class="card-desc">Processed 25GB+ of NYC 311 and NYPD data with Python and SQL and found 12+ spatial safety patterns, shown in Folium maps and a FastAPI dashboard.</p>
-            <ul class="card-tech"><li>Python</li><li>SQL</li><li>FastAPI</li><li>Folium</li></ul>
-          </div>
-
-          <div class="other-card reveal">
-            <div class="card-top">
-              <div class="card-links">
-                <a href="https://github.com/rahul9908/enterprise-reporting-governance-modernization" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-              </div>
-            </div>
-            <h4 class="card-title">Reporting Governance Modernization</h4>
-            <p class="card-desc">Replaced scattered department spreadsheets with one governed Power BI report. The reporting cycle went from 5 days to 2, freeing about $69K of staff time a year.</p>
-            <ul class="card-tech"><li>Power BI</li><li>DAX</li><li>SQL</li></ul>
-          </div>
-
-          <div class="other-card reveal">
-            <div class="card-top">
-              <div class="card-links">
-                <a href="https://github.com/rahul9908/home-depot-financial-performance-analytics" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-              </div>
-            </div>
-            <h4 class="card-title">Home Depot Financial Analysis</h4>
-            <p class="card-desc">Pulled Home Depot&rsquo;s SEC filings into an Excel and Power BI model to analyze margins, ROIC and growth, ending in a hold/monitor recommendation.</p>
-            <ul class="card-tech"><li>Python</li><li>Power BI</li><li>Excel</li><li>SEC API</li></ul>
+            <p class="card-desc">Mobile web app for saving notes, photos and voice memos and asking questions about them. Answers come only from what you saved, with sources.</p>
+            <ul class="card-tech"><li>React</li><li>TypeScript</li><li>Semantic Search</li><li>Vitest</li></ul>
           </div>
 
           <div class="other-card reveal">
@@ -406,7 +393,7 @@
               </div>
             </div>
             <h4 class="card-title">US Accident Insights</h4>
-            <p class="card-desc">Location and time analysis of 4.2M+ US traffic records in R, with reproducible R Markdown reports.</p>
+            <p class="card-desc">Location and time analysis of US traffic accident records in R, with reproducible R Markdown reports.</p>
             <ul class="card-tech"><li>R</li><li>ggplot2</li><li>Statistical Analysis</li></ul>
           </div>
 
@@ -433,27 +420,27 @@
 
           <div class="skill-category">
             <p class="skill-cat-label">Cloud &amp; Data Engineering</p>
-            <div class="skill-tags"><span>AWS (S3, Glue, EMR, Lambda)</span><span>Snowflake</span><span>Redshift</span><span>Databricks</span><span>Airflow</span><span>dbt</span><span>PySpark</span><span>ETL / ELT</span><span>NATS JetStream</span></div>
+            <div class="skill-tags"><span>AWS</span><span>Azure</span><span>GCP</span><span>S3</span><span>Snowflake</span><span>BigQuery</span><span>Redshift</span><span>Databricks</span><span>Unity Catalog</span><span>Delta Lake</span><span>PySpark</span></div>
           </div>
 
           <div class="skill-category">
             <p class="skill-cat-label">Data Modeling &amp; Quality</p>
-            <div class="skill-tags"><span>Dimensional Modeling</span><span>SCD Type 2</span><span>Data Contracts</span><span>Schema Validation</span><span>Delta Lake</span><span>PostgreSQL</span></div>
+            <div class="skill-tags"><span>Data Governance</span><span>Data Lineage</span><span>Data Warehousing</span><span>dbt Tests</span><span>Great Expectations</span><span>Data Contracts</span><span>SCD Type 2</span></div>
           </div>
 
           <div class="skill-category">
-            <p class="skill-cat-label">Programming &amp; Systems</p>
-            <div class="skill-tags"><span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span><span>FastAPI</span><span>REST APIs</span><span>System Design</span></div>
+            <p class="skill-cat-label">Pipelines &amp; Programming</p>
+            <div class="skill-tags"><span>Python</span><span>SQL</span><span>Kafka</span><span>Airflow</span><span>Azure Data Factory</span><span>Dagster</span><span>Fivetran</span><span>dbt</span><span>REST APIs</span><span>PostgreSQL</span></div>
           </div>
 
           <div class="skill-category">
             <p class="skill-cat-label">DevOps</p>
-            <div class="skill-tags"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>Git</span><span>CI/CD</span></div>
+            <div class="skill-tags"><span>Prometheus</span><span>Access Control (RBAC)</span><span>Docker</span><span>Kubernetes (AKS)</span><span>Terraform</span><span>GitHub Actions</span><span>Linux</span><span>Claude Code</span></div>
           </div>
 
           <div class="skill-category">
-            <p class="skill-cat-label">BI &amp; AI</p>
-            <div class="skill-tags"><span>Tableau</span><span>Power BI</span><span>DAX</span><span>RAG</span><span>FAISS</span><span>Chroma</span><span>mem0</span><span>Claude Code</span></div>
+            <p class="skill-cat-label">BI</p>
+            <div class="skill-tags"><span>Tableau</span><span>Power BI</span><span>Microsoft Fabric</span><span>Semantic Models</span></div>
           </div>
 
         </div>
